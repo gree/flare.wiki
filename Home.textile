@@ -27,7 +27,7 @@ h4. nice=20
 h4. extended features
 
 * cas id(version, in flare) is also available w/ set, add, replace, append, prepend, and delete ops
-* "<proxy node_key,...>set ..." means that ops are proxied
+* "&lt;proxy node_key,...&gt;set ..." means that ops are proxied
 * stats shows number of pool threads
 * stats nodes op
 * stats threads [request] op
