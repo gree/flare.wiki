@@ -36,6 +36,8 @@ h3. rough note for developer(= me)
 * management tools
 ** slave delay detection
 
+* reliable client library
+
 h4. archive (anyway)
 
 * -monitoring thread (handler_monitor in lib) (thread_type=thread_type_monitor)-
