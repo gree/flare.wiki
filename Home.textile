@@ -2,8 +2,6 @@ h2. flare
 
 h3. rough note for developer(= me)
 
-* tchoptimize/tchtune support
-
 * documentation
 
 * performance tunes (get rid of shared_ptr:)
@@ -78,3 +76,5 @@ h4. archive (anyway)
 * -stats update hooks-
 
 * -64 bit fixes-
+
+* -tchoptimize/tchtune support-
