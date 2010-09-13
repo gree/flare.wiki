@@ -18,7 +18,7 @@ h3. rough note for developer(= me)
 ** standby for index server
 ** support read only activate of new partition
 
-h.4 archive (anyway)
+h4. archive (anyway)
 
 * -monitoring thread (handler_monitor in lib) (thread_type=thread_type_monitor)-
 ** -adding monitor-interval (sec)-
