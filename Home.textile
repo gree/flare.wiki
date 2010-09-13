@@ -2,14 +2,11 @@ h2. flare
 
 h3. rough note for developer(= me)
 
-* op implementation
-** incr
-** decr
-** vervosity
-
 * 64 bit fixes
 
 * documentation
+
+* performance tunes
 
 * queue retry/failover architecture (this should be very important:)
 ** update logs
@@ -59,9 +56,12 @@ h4. archive (anyway)
 * -"set" op-
 * -"get" op-
 * -"delete" op-
-* -add-
-* -replace-
-* -cas-
+* -"add" op-
+* -"replace" op-
+* -"cas" op-
+* -"incr" op-
+* -"decr" op-
+* -"vervosity" op-
 
 * -implement proxy framework (w/ proxy-concurrency ini option)-
 
