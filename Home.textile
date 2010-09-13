@@ -7,7 +7,6 @@ h3. rough note for developer(= me)
 
 * implement get, set, ...
 * implement proxy framework (w/ proxy-concurrency ini option)
-** failure logs
 
 * queue retry/failover architecture (this should be very important:)
 ** queue failure logs?
