@@ -2,11 +2,11 @@ h2. flare
 
 h3. rough note for developer(= me)
 
-* documentation (in english)
-
 * queue retry/failover architecture (this should be very important to achieve complete redundncy, robustness and reliability:)
 ** update logs
 ** queue failure logs?
+
+* file system implementation w/ FUSE
 
 * luxio storage
 * tcb storage
@@ -19,7 +19,6 @@ h3. rough note for developer(= me)
 h4. nice=20
 
 * standby for index server
-* file system implementation w/ FUSE
 
 h4. archive (anyway)
 
@@ -69,3 +68,5 @@ h4. archive (anyway)
 * -tchoptimize/tchtune support-
 
 * -mysql replication (experimental)-
+
+* -documentation (in english)- (anyway)
