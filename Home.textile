@@ -2,7 +2,6 @@ h2. flare
 
 h3. rough note for developer(= me)
 
-* fix delete op (a little bit...)
 * stress tests (and debug)
 
 * op implementation
@@ -70,3 +69,5 @@ h4. archive (anyway)
 
 * -node reconstruction-
 * -support read only activate of new partition-
+
+* -fix delete op (a little bit...)-
