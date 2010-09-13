@@ -62,6 +62,9 @@ h4. archive (anyway)
 * -"node role" op-
 * -"node state" op-
 * -"node remove" op-
+* -"set" op-
+* -"get" op-
+* -"delete" op-
 
 * -implement proxy framework (w/ proxy-concurrency ini option)-
 
