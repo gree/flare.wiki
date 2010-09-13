@@ -12,6 +12,8 @@ h3. rough note for developer(= me)
 
 * stats threads causes segfault under heavy load (-> perhaps fixed but not yet verified)
 
+* connection::write() does not retry in case of EAGAIN w/ specific case (not yet verified)
+
 * queue retry/failover architecture (this should be very important to achieve complete redundncy, robustness and reliability)
 ** update logs
 ** queue failure logs
