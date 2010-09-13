@@ -14,9 +14,10 @@ h3. rough note for developer(= me)
 * queue retry/failover architecture (this should be very important:)
 ** queue failure logs?
 
-* nice=20
-** standby for index server
-** support read only activate of new partition
+h4. nice=20
+
+* standby for index server
+* support read only activate of new partition
 
 h4. archive (anyway)
 
