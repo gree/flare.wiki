@@ -31,7 +31,7 @@ h3. rough note for developer(= me)
 
 * think about table database
 
-* more flexible distibution (algorithm based w/ arbitary weight for each node, mapping based...)
+* more flexible distribution (algorithm based w/ arbitary weight for each node, mapping based...)
 * standby for index server
 * performance tunes (get rid of shared_ptr, and bogus memory copies)
 
