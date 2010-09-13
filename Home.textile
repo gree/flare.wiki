@@ -4,6 +4,7 @@ h3. rough note for developer(= me)
 
 * fix deamonize sequence
 * restart *very* frequently fails due to index node cannot detect node down -> update error messages
+** send node state=down messages in case of graceful shutdown
 
 * fix dynamic key balancing algorithm
 
