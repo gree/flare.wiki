@@ -2,6 +2,8 @@ h2. flare
 
 h3. rough note for developer(= me)
 
+* support uds
+
 * fix deamonize sequence
 * restart *very* frequently fails due to index node cannot detect node down -> update error messages
 ** send node state=down messages in case of graceful shutdown
@@ -14,10 +16,13 @@ h3. rough note for developer(= me)
 
 * file system implementation w/ FUSE
 
-* luxio storage
 * tcb storage
+* on memory storage
+* luxio storage
 
 * doc comments
+
+* think about table database
 
 h4. nice=20
 
