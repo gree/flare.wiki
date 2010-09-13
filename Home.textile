@@ -3,7 +3,6 @@ h2. flare
 h3. rough note for developer(= me)
 
 * op implementation
-** cas
 ** incr
 ** decr
 ** vervosity
@@ -62,6 +61,7 @@ h4. archive (anyway)
 * -"delete" op-
 * -add-
 * -replace-
+* -cas-
 
 * -implement proxy framework (w/ proxy-concurrency ini option)-
 
