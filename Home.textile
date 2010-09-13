@@ -3,7 +3,6 @@ h2. flare
 h3. rough note for developer(= me)
 
 * "node role" op
-* "node state" op
 
 * storage object (+ storage_tch or so)
 ** update logs
@@ -15,7 +14,9 @@ h3. rough note for developer(= me)
 * queue retry/failover architecture (this should be very important:)
 ** queue failure logs?
 
-* standby for index server
+* nice=20
+** standby for index server
+** "node state" op
 
 * -monitoring thread (handler_monitor in lib) (thread_type=thread_type_monitor)-
 ** -adding monitor-interval (sec)-
