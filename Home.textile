@@ -2,7 +2,7 @@ h2. flare
 
 h3. rough note for developer(= me)
 
-* stress tests (and debug)
+* stats update hooks
 
 * op implementation
 ** add
@@ -12,7 +12,7 @@ h3. rough note for developer(= me)
 ** decr
 ** vervosity
 
-* stats update hooks
+* 64 bit fixes
 
 * documentation
 
@@ -71,3 +71,5 @@ h4. archive (anyway)
 * -support read only activate of new partition-
 
 * -fix delete op (a little bit...)-
+
+* -stress tests (and debug)-
