@@ -18,6 +18,7 @@ h4. nice=20
 
 * standby for index server
 * mysql replication:)
+* file system implementation w/ FUSE
 
 h4. extended features
 
