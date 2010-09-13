@@ -5,30 +5,36 @@ h3. rough note for developer(= me)
 * support uds
 
 * fix deamonize sequence
-* restart *very* frequently fails due to index node cannot detect node down -> update error messages
-** send node state=down messages in case of graceful shutdown
+** restart *very* frequently fails due to index node cannot detect node down -> update error messages
+** send node state=down messages in case of graceful shutdown (not yet confirmed)
 
 * fix dynamic key balancing algorithm
 
-* queue retry/failover architecture (this should be very important to achieve complete redundncy, robustness and reliability:)
+* stats threads causes segfault under heavy load (-> perhaps fixed but not yet verified)
+
+* queue retry/failover architecture (this should be very important to achieve complete redundncy, robustness and reliability)
 ** update logs
-** queue failure logs?
+** queue failure logs
+** re-queue in case of node down detection
+
+* threads per request -> libevent
 
 * file system implementation w/ FUSE
 
 * tcb storage
-* on memory storage
+* on memory storage (like memcached)
 * luxio storage
 
 * doc comments
 
 * think about table database
 
-h4. nice=20
-
 * more flexible distibution (algorithm based w/ arbitary weight for each node, mapping based...)
 * standby for index server
-* performance tunes (get rid of shared_ptr, and bogus memory copies:)
+* performance tunes (get rid of shared_ptr, and bogus memory copies)
+
+* management tools
+** slave delay detection
 
 h4. archive (anyway)
 
