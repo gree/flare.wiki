@@ -2,28 +2,33 @@ h2. flare
 
 h3. rough note for developer(= me)
 
-* monitoring thread (handler_monitor in lib) (thread_type=thread_type_monitor)
-** adding monitor-interval (sec)
-** monitoring thread waits for monitor-interval sec w/ thread::queue_wait() (or something like that) - pthread_cond_timedwait()
-** if timedout, send ping and if not, do somes ops according to queue
-* queue framework in thread (pass derived thread_queue object and down cast w/ dynamic_cast)
-** (perhaps) I do not pass op objects directly to thread queue
-** queue object will be handled w/ shared_ptr
-
-* implement "stats nodes"
-* implement "stats monitors"
-
-* state=(active|standby|...?)
-* adding role=(master|slave|proxy...)
+* log message clean up
 
 * "node role" op
+* "node state" op
+* handling node down event
 
 * storage object (+ storage_tch or so)
+** update logs
 
 * implement get, set, ...
 * implement proxy framework (w/ proxy-concurrency ini option)
+** failure logs
 
-* (check out log level and its information - is it suitable?)
-* update logs?
+* queue failure logs?
 
 * standby for index server
+
+* -monitoring thread (handler_monitor in lib) (thread_type=thread_type_monitor)-
+** -adding monitor-interval (sec)-
+** -monitoring thread waits for monitor-interval sec w/ thread::queue_wait() (or something like that) - pthread_cond_timedwait()-
+** -if timedout, send ping and if not, do somes ops according to queue-
+* -queue framework in thread (pass derived thread_queue object and down cast w/ dynamic_cast)-
+** -(perhaps) I do not pass op objects directly to thread queue-
+** -queue object will be handled w/ shared_ptr-
+
+* -implement "stats nodes"-
+* -implement "stats monitors"(i do not need this, anyway)-
+
+* -state=(active|standby|...?)-
+* -adding role=(master|slave|proxy...)-
