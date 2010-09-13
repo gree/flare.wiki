@@ -2,21 +2,31 @@ h2. flare
 
 h3. rough note for developer(= me)
 
-* storage object (+ storage_tch or so)
-** update logs
+* fix delete op (a little bit...)
+* stress tests (and debug)
 
-* implement get, set, ...
-* implement proxy framework (w/ proxy-concurrency ini option)
+* op implementation
+** add
+** replace
+** cas
+** incr
+** decr
+** vervosity
+
+* stats update hooks
+
+* documentation
 
 * queue retry/failover architecture (this should be very important:)
+** update logs
 ** queue failure logs?
 
-* node reconstruction
+* tcb storage
 
 h4. nice=20
 
 * standby for index server
-* support read only activate of new partition
+* mysql replication:)
 
 h4. extended features
 
@@ -25,6 +35,9 @@ h4. extended features
 * stats shows number of pool threads
 * stats nodes op
 * stats threads [request] op
+* dump
+* kill
+* node (add|remove|role|state|sync)
 * arbitary length of key (more than 250 bytes)
 
 h4. archive (anyway)
@@ -49,3 +62,8 @@ h4. archive (anyway)
 * -"node role" op-
 * -"node state" op-
 * -"node remove" op-
+
+* -implement proxy framework (w/ proxy-concurrency ini option)-
+
+* -node reconstruction-
+* -support read only activate of new partition-
