@@ -8,7 +8,7 @@ h3. rough note for developer(= me)
 
 * doc comments
 
-* queue retry/failover architecture (this should be very important:)
+* queue retry/failover architecture (this should be very important to achieve complete redundncy, robustness and reliability:)
 ** update logs
 ** queue failure logs?
 
