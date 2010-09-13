@@ -11,6 +11,8 @@ h3. rough note for developer(= me)
 * queue retry/failover architecture (this should be very important:)
 ** queue failure logs?
 
+* node reconstruction
+
 h4. nice=20
 
 * standby for index server
