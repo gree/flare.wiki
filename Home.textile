@@ -2,8 +2,6 @@ h2. flare
 
 h3. rough note for developer(= me)
 
-* support uds
-
 * fix deamonize sequence
 ** restart *very* frequently fails due to index node cannot detect node down -> update error messages
 ** send node state=down messages in case of graceful shutdown (not yet confirmed)
@@ -94,3 +92,5 @@ h4. archive (anyway)
 * -index server stalls when one or mode node get network-unreachable(like "no route to host")? - more investigation required-
 
 * -key dump op-
+
+* -support uds-
