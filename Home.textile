@@ -2,8 +2,6 @@ h2. flare
 
 h3. rough note for developer(= me)
 
-* "node remove" op
-
 * storage object (+ storage_tch or so)
 ** update logs
 
@@ -40,3 +38,4 @@ h4. archive (anyway)
 * -handling node down/up event-
 * -"node role" op-
 * -"node state" op-
+* -"node remove" op-
