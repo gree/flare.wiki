@@ -5,6 +5,8 @@ h3. rough note for developer(= me)
 * fix deamonize sequence
 * restart *very* frequently fails due to index node cannot detect node down -> update error messages
 
+* fix dynamic key balancing algorithm
+
 * queue retry/failover architecture (this should be very important to achieve complete redundncy, robustness and reliability:)
 ** update logs
 ** queue failure logs?
@@ -13,8 +15,6 @@ h3. rough note for developer(= me)
 
 * luxio storage
 * tcb storage
-
-* key dump op
 
 * doc comments
 
@@ -76,3 +76,5 @@ h4. archive (anyway)
 * -documentation (in english)- (anyway)
 
 * -index server stalls when one or mode node get network-unreachable(like "no route to host")? - more investigation required-
+
+* -key dump op-
