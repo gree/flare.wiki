@@ -16,6 +16,15 @@ h4. nice=20
 * standby for index server
 * support read only activate of new partition
 
+h4. extended features
+
+* cas id(version, in flare) is also available w/ set, add, replace, append, prepend, and delete ops
+* "<proxy node_key,...>set ..." means that ops are proxied
+* stats shows number of pool threads
+* stats nodes op
+* stats threads [request] op
+* arbitary length of key (more than 250 bytes)
+
 h4. archive (anyway)
 
 * -monitoring thread (handler_monitor in lib) (thread_type=thread_type_monitor)-
