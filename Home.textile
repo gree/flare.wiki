@@ -2,7 +2,6 @@ h2. flare
 
 h3. rough note for developer(= me)
 
-* "node role" op
 * "node remove" op
 
 * storage object (+ storage_tch or so)
@@ -17,7 +16,7 @@ h3. rough note for developer(= me)
 
 * nice=20
 ** standby for index server
-** "node state" op
+** support read only activate of new partition
 
 * -monitoring thread (handler_monitor in lib) (thread_type=thread_type_monitor)-
 ** -adding monitor-interval (sec)-
@@ -36,3 +35,5 @@ h3. rough note for developer(= me)
 * -log message clean up (defered:)-
 
 * -handling node down/up event-
+* -"node role" op-
+* -"node state" op-
