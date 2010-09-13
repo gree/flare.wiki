@@ -2,6 +2,9 @@ h2. flare
 
 h3. rough note for developer(= me)
 
+* fix deamonize sequence
+* restart *very* frequently fails due to index node cannot detect node down -> update error messages
+
 * queue retry/failover architecture (this should be very important to achieve complete redundncy, robustness and reliability:)
 ** update logs
 ** queue failure logs?
