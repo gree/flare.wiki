@@ -6,6 +6,8 @@ h3. rough note for developer(= me)
 ** update logs
 ** queue failure logs?
 
+* index server stalls when one or mode node get network-unreachable(like "no route to host")? - more investigation required
+
 * file system implementation w/ FUSE
 
 * luxio storage
