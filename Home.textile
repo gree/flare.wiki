@@ -3,7 +3,6 @@ h2. flare
 h3. rough note for developer(= me)
 
 * documentation (in english)
-* mysql replication (experimental)
 
 * queue retry/failover architecture (this should be very important to achieve complete redundncy, robustness and reliability:)
 ** update logs
@@ -80,3 +79,5 @@ h4. archive (anyway)
 * -64 bit fixes-
 
 * -tchoptimize/tchtune support-
+
+* -mysql replication (experimental)-
