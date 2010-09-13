@@ -2,11 +2,11 @@ h2. flare
 
 h3. rough note for developer(= me)
 
-* 64 bit fixes
-
 * documentation
 
-* performance tunes
+* performance tunes (get rid of shared_ptr:)
+
+* doc comments
 
 * queue retry/failover architecture (this should be very important:)
 ** update logs
@@ -74,3 +74,5 @@ h4. archive (anyway)
 * -stress tests (and debug)-
 
 * -stats update hooks-
+
+* -64 bit fixes-
