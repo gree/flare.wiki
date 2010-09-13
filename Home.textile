@@ -2,11 +2,8 @@ h2. flare
 
 h3. rough note for developer(= me)
 
-* log message clean up
-
 * "node role" op
 * "node state" op
-* handling node down event
 
 * storage object (+ storage_tch or so)
 ** update logs
@@ -15,9 +12,8 @@ h3. rough note for developer(= me)
 * implement proxy framework (w/ proxy-concurrency ini option)
 ** failure logs
 
-* queue retry/failover architecture
-
-* queue failure logs?
+* queue retry/failover architecture (this should be very important:)
+** queue failure logs?
 
 * standby for index server
 
@@ -34,3 +30,7 @@ h3. rough note for developer(= me)
 
 * -state=(active|standby|...?)-
 * -adding role=(master|slave|proxy...)-
+
+* -log message clean up (defered:)-
+
+* -handling node down/up event-
