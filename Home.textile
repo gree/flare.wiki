@@ -3,6 +3,7 @@ h2. flare
 h3. rough note for developer(= me)
 
 * "node role" op
+* "node remove" op
 
 * storage object (+ storage_tch or so)
 ** update logs
