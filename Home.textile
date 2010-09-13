@@ -2,10 +2,7 @@ h2. flare
 
 h3. rough note for developer(= me)
 
-* stats update hooks
-
 * op implementation
-** add
 ** replace
 ** cas
 ** incr
@@ -64,6 +61,7 @@ h4. archive (anyway)
 * -"set" op-
 * -"get" op-
 * -"delete" op-
+* -add-
 
 * -implement proxy framework (w/ proxy-concurrency ini option)-
 
@@ -73,3 +71,5 @@ h4. archive (anyway)
 * -fix delete op (a little bit...)-
 
 * -stress tests (and debug)-
+
+* -stats update hooks-
