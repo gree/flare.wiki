@@ -6,8 +6,6 @@ h3. rough note for developer(= me)
 ** restart *very* frequently fails due to index node cannot detect node down -> update error messages
 ** send node state=down messages in case of graceful shutdown (not yet confirmed)
 
-* fix dynamic key balancing algorithm
-
 * stats threads causes segfault under heavy load (-> perhaps fixed but not yet verified)
 
 * connection::write() does not retry in case of EAGAIN w/ specific case (not yet verified)
@@ -25,18 +23,18 @@ h3. rough note for developer(= me)
 * on memory storage (like memcached)
 * luxio storage
 
-* doc comments
-
 * think about table database
 
 * more flexible distribution (algorithm based w/ arbitary weight for each node, mapping based...)
 * standby for index server
-* performance tunes (get rid of shared_ptr, and bogus memory copies)
 
 * management tools
 ** slave delay detection
 
 * reliable client library
+
+* performance tunes (get rid of shared_ptr, and bogus memory copies)
+* doc comments
 
 h4. archive (anyway)
 
@@ -94,3 +92,5 @@ h4. archive (anyway)
 * -key dump op-
 
 * -support uds-
+
+* -fix dynamic key balancing algorithm-
