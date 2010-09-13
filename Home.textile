@@ -4,15 +4,16 @@ h3. rough note for developer(= me)
 
 * documentation
 
-* performance tunes (get rid of shared_ptr:)
-
-* doc comments
-
 * queue retry/failover architecture (this should be very important to achieve complete redundncy, robustness and reliability:)
 ** update logs
 ** queue failure logs?
 
 * tcb storage
+
+* key dump op
+
+* performance tunes (get rid of shared_ptr:)
+* doc comments
 
 h4. nice=20
 
