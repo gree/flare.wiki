@@ -2,11 +2,11 @@ h2. flare
 
 h3. rough note for developer(= me)
 
+* feature to shrink partition
+
 * fix deamonize sequence
 ** restart *very* frequently fails due to index node cannot detect node down -> update error messages
 ** send node state=down messages in case of graceful shutdown (not yet confirmed)
-
-* stats threads causes segfault under heavy load (-> perhaps fixed but not yet verified)
 
 * connection::write() does not retry in case of EAGAIN w/ specific case (not yet verified)
 
@@ -19,7 +19,6 @@ h3. rough note for developer(= me)
 
 * file system implementation w/ FUSE
 
-* tcb storage
 * on memory storage (like memcached)
 * luxio storage
 
@@ -27,9 +26,6 @@ h3. rough note for developer(= me)
 
 * more flexible distribution (algorithm based w/ arbitary weight for each node, mapping based...)
 * standby for index server
-
-* management tools
-** slave delay detection
 
 * reliable client library
 
@@ -94,3 +90,10 @@ h4. archive (anyway)
 * -support uds-
 
 * -fix dynamic key balancing algorithm-
+
+* -stats threads causes segfault under heavy load (-> perhaps fixed but not yet verified)-
+
+* -tcb storage-
+
+*- management tools-
+** -slave delay detection-
