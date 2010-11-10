@@ -2,6 +2,8 @@ h2. flare
 
 h3. rough note for developer(= me)
 
+* first proxy request sometimes slow down
+
 * check procs around an iteration lock
 
 * shrink partition support
