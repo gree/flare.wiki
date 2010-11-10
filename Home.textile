@@ -97,5 +97,5 @@ h4. archive (anyway)
 
 * -tcb storage-
 
-*- management tools-
+* - management tools-
 ** -slave delay detection-
