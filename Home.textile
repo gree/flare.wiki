@@ -2,7 +2,9 @@ h2. flare
 
 h3. rough note for developer(= me)
 
-* feature to shrink partition
+* check procs around an iteration lock
+
+* shrink partition support
 
 * fix deamonize sequence
 ** restart *very* frequently fails due to index node cannot detect node down -> update error messages
