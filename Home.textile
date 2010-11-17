@@ -2,8 +2,6 @@ h2. flare
 
 h3. rough note for developer(= me)
 
-* first proxy request sometimes slow down
-
 * check procs around an iteration lock
 
 * shrink partition support
@@ -27,6 +25,7 @@ h3. rough note for developer(= me)
 * luxio storage
 
 * think about table database
+* support other data models (e.g. key:value = 1:n, something like redis)
 
 * more flexible distribution (algorithm based w/ arbitary weight for each node, mapping based...)
 * standby for index server
@@ -101,3 +100,5 @@ h4. archive (anyway)
 
 * -management tools-
 ** -slave delay detection-
+
+* -first proxy request sometimes slow down-
