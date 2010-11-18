@@ -4,6 +4,8 @@ h3. rough note for developer(= me)
 
 * check procs around an iteration lock
 
+* index server failover
+
 * shrink partition support
 
 * fix deamonize sequence
