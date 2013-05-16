@@ -14,6 +14,7 @@ Flare supports some extended commands and arguments (not in memcached).
 
 **syntax**
 > dump ([wait]) ([partition]) ([partition size])
+
 **response**
 > VALUE [key] [flag] [size] [version] [expiration]~
 > (data)~
