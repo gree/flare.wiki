@@ -1,3 +1,6 @@
+
+EN / [JP](News-JP)
+
 ## Old News
 
 ### [2010/11/09] 1.0.10 release
