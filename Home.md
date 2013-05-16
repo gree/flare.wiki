@@ -112,11 +112,10 @@ released 1.0.12
 ### [2010/11/20] 1.0.11 release
 
 released 1.0.11
-* * 
+
 - Feature Updates
  - added --partition-size option (default=1024)
  - added --partition-modular-virtual option (default=4096)
-
 - Bug Fixes
  - fix possible dead locks (could happen when activating new master node under heavy load)
  - suppress bogus master reconstruction, happens when slave is promoted to master
