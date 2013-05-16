@@ -134,9 +134,7 @@ Following options are also available as command line options, and "[dynamic]" op
 - specify size of removed header cache (default=65536)
 
 **stroage-compress**
-- compress option of storage data (deflate
-- bz2
-- tcbs) (default=none)
+- compress option of storage data (deflate|bz2|tcbs) (default=none)
 
 **storage-large**
 - specifiy this if you will use large number of data (greater than 4GB) (default=none)
