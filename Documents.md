@@ -1,7 +1,7 @@
-EN / [JP](Documents-JP)
+EN / [JP](Documents JP)
 
 - [Installation](Installation)
-- How to
+- How-to
  - [Tutorial](Tutorial)
  - [MySQL replication support (experimental)](MySQL replication support)
 - [Reference](Reference)
