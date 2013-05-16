@@ -5,7 +5,7 @@ Flare can behave as MySQL master server w/ following procedure (author just exam
 - build Flare w/ --enable-mysql-replication option (Debian package version of Flare is built w/ this option)
 - adding following lines to flared.conf
 
-    enable mysql replication feature (just comment this out disables this feature)
+    # enable mysql replication feature (just comment this out disables this feature)
     mysql-replication = true
     # port number
     mysql-replication-port = 12122
