@@ -6,7 +6,9 @@ EN / [JP](wiki/Home-JP)
 Flare is a distributed, and persistent key-value storage compatible with [memcached](http://www.danga.com/memcached/), with several additional features (as follows):
 
 - persistent storage (you can use flare as persistent memcached)
-- pluggable storage ([Tokyo Cabinet](http://fallabs.com/tokyocabinet/) and [Kyoto Cabinet](http://fallabs.com/kyotocabinet/) -experimental- are currently available)
+- pluggable storage
+ - [Tokyo Cabinet](http://fallabs.com/tokyocabinet/)
+ - [Kyoto Cabinet](http://fallabs.com/kyotocabinet/) (experimental)
 - data replication (synchronous or asynchronous)
 - data partitioning (automatically partitioned according to the number of master servers (transparent for clients)
 - dynamic reconstruction, and partitioning (you can dynamically (I mean, without any service interruption) add slave servers and partition master servers)
