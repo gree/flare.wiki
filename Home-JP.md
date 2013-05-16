@@ -9,7 +9,7 @@ Flareは[memcached](http://www.danga.com/memcached/)互換の分散key-valueス�
 - データ永続性 (persistentなmemcachedとして利用可能です)
 - プラガブルストレージ
  - [Tokyo Cabinet](http://fallabs.com/tokyocabinet/)
- - [Kyoto Cabinet](http://fallabs.com/kyotocabinet/) Cabinet (experimental)
+ - [Kyoto Cabinet](http://fallabs.com/kyotocabinet/) (experimental)
 - データレプリケーション (任意の数のスレーブサーバを構築可能です)
 - データパーティショニング (masterサーバを任意の数に分割可能です)
 - 動的再構築 (slaveサーバやmasterサーバの増設をサービスを停止することなく容易に行うことができます)
