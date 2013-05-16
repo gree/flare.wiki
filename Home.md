@@ -1,3 +1,5 @@
+EN / [JP](Home-Jp)
+
 ## Flare
 
 Flare is a distributed, and persistent key-value storage compatible with [memcached](http://www.danga.com/memcached/), with several additional features (as follows):
