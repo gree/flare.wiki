@@ -1,7 +1,9 @@
 EN / [JP](Documents-JP)
 
 - [Installation](Installation)
-- [How To](Tutorial)
+- How to
+ - [Tutorial](Tutorial)
+ - [MySQL replication support (experimental)](MySQL replication support)
 - [Reference](Reference)
  - [Compatibility with memcached](Compatibility with memcached)
 - [FAQ](FAQ)
