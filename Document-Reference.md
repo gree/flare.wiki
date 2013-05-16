@@ -13,6 +13,7 @@ Flare supports some extended commands and arguments (not in memcached).
 #### dump
 
 **syntax**
+
     dump ([wait]) ([partition]) ([partition size])
 
 **response**
