@@ -20,6 +20,8 @@ flared.conf:
 
 - create table according to database name and table name above
 
+mysql:
+
     mysql> CREATE DATABASE flare;
     Query OK, 1 row affected (0.00 sec)
     mysql> use flare;
