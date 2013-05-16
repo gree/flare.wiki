@@ -1,4 +1,4 @@
-EN / [JP](Home JP)
+EN / [JP](Home(JP))
 
 ## Flare
 
