@@ -1,3 +1,5 @@
+EN / [JP](Reference JP)
+
 ## flarei (index server)
 
 ### command line option
