@@ -1,9 +1,9 @@
 EN / [JP](Documents-JP)
 
-- [Installation](Document-Installation)
-- [How To](Document-Tutorial)
-- [Reference](Document-Reference)
-- [FAQ](Document-FAQ)
+- [Installation](Installation)
+- [How To](Tutorial)
+- [Reference](Reference)
+- [FAQ](FAQ)
 
 ## Supported Operating Systems
 
