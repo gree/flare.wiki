@@ -16,9 +16,9 @@ Flare is a distributed, and persistent key-value storage compatible with [memcac
 
 Flare is free software base on [GNU GENERAL PUBLIC LICENSE Version 2](http://www.gnu.org/licenses/gpl-2.0.html).
 
-- [Download](wiki/Download) (latest version: 1.0.17.1)
+- [[Download|Download]] (latest version: 1.0.17.1)
 - [Source Code Repository (github)](http://github.com/gree/flare/tree)
-- [Documents](wiki/Documents)
+- [[Documents|Documents]]
 
 ## News
 
@@ -119,4 +119,4 @@ released 1.0.11
  - fix possible dead locks (could happen when activating new master node under heavy load)
  - suppress bogus master reconstruction, happens when slave is promoted to master
 
-[Old News](News-en)
+[[Old News|News]]
