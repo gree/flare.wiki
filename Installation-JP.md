@@ -11,7 +11,7 @@
 
 をインストールしておきます(最近のOSでしたらもう既にインストールされていることでしょう)。
 
-次に[[Tokyo Cabinetのページ|http://tokyocabinet.sourceforge.net/]]から最新版のソースコードパッケージをダウンロードします(2008/11/25現在1.3.20が最新版です)。あとは普通にconfigure -> make -> make installです(下記のconfigureオプションは趣味ですので適当に変更してください)。
+次に[[Tokyo Cabinetのページ|http://fallabs.com/tokyocabinet/]]から最新版のソースコードパッケージをダウンロードします(2008/11/25現在1.3.20が最新版です)。あとは普通にconfigure -> make -> make installです(下記のconfigureオプションは趣味ですので適当に変更してください)。
 
     $ wget 'http://tokyocabinet.sourceforge.net/tokyocabinet-1.3.20.tar.gz'
     $ tar zxvf tokyocabinet-1.3.20.tar.gz
