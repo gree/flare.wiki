@@ -1,5 +1,3 @@
-## Compatibility with memcached
-
 ### Incompatibility
 
 #### flush_all <expiration time>
