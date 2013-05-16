@@ -16,10 +16,10 @@ Flare supports some extended commands and arguments (not in memcached).
 > dump ([wait]) ([partition]) ([partition size])
 
 **response**
-> VALUE [key] [flag] [size] [version] [expiration]~
-> (data)~
-> ...~
-> END
+`VALUE [key] [flag] [size] [version] [expiration]
+(data)
+...
+END`
 
 - wait: wait msec for each key retrieval (msec) (default = 0)
 - partition: target partition to dump
