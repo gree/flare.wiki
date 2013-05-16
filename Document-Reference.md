@@ -1,18 +1,18 @@
-* Compatibility with memcached [#w333e53b]
+## Compatibility with memcached
 
 #contents
 
-** Incompatibility [#fa998549]
+### Incompatibility
 
-*** flush_all <expiration time> [#c6aa796b]
+#### flush_all <expiration time>
 
 Flare does not support expiration time argument of a flush_all command (flush_all command itself is ''supported'').
 
-** Upward compatibility [#wcb21812]
+** Upward compatibility
 
 Flare supports some extended commands and arguments (not in memcached).
 
-*** dump [#f52467c4]
+#### dump
 
 :syntax|dump ([wait]) ([partition]) ([partition size])
 :response|VALUE [key] [flag] [size] [version] [expiration]~
@@ -26,7 +26,7 @@ END
 
 Dump all the data in the target node. If partition arguments are specified, only data in target partition are dumped.
 
-*** dump_key (>= 1.1.0) [#tb5f1fc8]
+#### dump_key (>= 1.1.0)
 
 :syntax|dump_key ([partition]) ([partition size])
 :response|KEY [key]~
@@ -38,41 +38,41 @@ END
 
 Dump all the keys in the target node. If partition arguments are specified, only keys in target partition are dumped.
 
-*** kill [#pffd4083]
+#### kill
 
 :syntax|kill [thread id]
 :response|OK
 
 Kill specified thread (thread id is identified via "stats threads").
 
-*** node add (index server only) [#h35903d0]
+#### node add (index server only)
 
 :syntax|node add [server name] [server port]
 :response|OK
 
 Node server sends this command at startup (internal command).
 
-*** node role (index server only) [#zcff7aff]
+#### node role (index server only)
 
 :syntax|node role [server name] [server port] [role=(master|slave|proxy)] [balance] ([partition])
 :response|OK
 
 Shift node role.
 
-*** node state (index server only) [#ie0a273f]
+#### node state (index server only)
 
 :syntax|node state [server name] [server port] [state=(active|prepare|down)]
 :response|OK
 
 Shift node state.
 
-*** node remove (index server only) [#rc8b81b1]
+#### node remove (index server only)
 
 :syntax|node remove [server name] [server port]
 
 Remove node from index server (only available if target node is down).
 
-*** node sync (index server only) [#fe48f301]
+#### node sync (index server only)
 
 :syntax|node sync~
 NODE [server name] [server port] [role] [state] [partition] [balance] [thread type]~
@@ -81,14 +81,14 @@ NODE [server name] [server port] [role] [state] [partition] [balance] [thread ty
 
 Index server sends this command to each node if index server detects any change of role or state (internal command).
 
-*** ping [#l623135c]
+#### ping
 
 :syntax|ping
 :response|OK
 
 Always return "OK" (internal command - to watch each node).
 
-*** stats nodes [#jea530e6]
+#### stats nodes
 
 :syntax|stats nodes
 :response|STAT [node key]:role [value=(master|slave|proxy)]~
@@ -99,7 +99,7 @@ STAT [node_key]:thread_type [value]
 
 Show all nodes ("thread_type" is internal id).
 
-*** stats threads [#wc39d557]
+#### stats threads
 
 :syntax|stats threads
 :response|STAT [thread id]:type [value]~
@@ -112,7 +112,7 @@ STAT [thread id]:queue [value]
 
 Show all threads.
 
-*** sync option [#q9f3ecee]
+#### sync option
 
 available on set/add/replace/append/prepend/incr/decr commands, like:
 
@@ -120,15 +120,15 @@ available on set/add/replace/append/prepend/incr/decr commands, like:
 
 if this option is specified, response is send ''after'' replication is done (just opposite way of "noreply" option).
 
-*** key length [#a904e219]
+#### key length
 
 Flare can accept keys more than 250 bytes.
 
-*** data length [#ncd9f557]
+#### data length
 
 Flare can accpet data more thatn 1M bytes (memcached returns "object too large").
 
-*** proxy identifier [#ffdd4315]
+#### proxy identifier
 
 Flare ''internally'' add proxy identifier w/ following format (to avoid infinite loop):
 
