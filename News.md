@@ -1,6 +1,6 @@
 ## Old News
 
-** [2010/11/09] 1.0.10 release
+### [2010/11/09] 1.0.10 release
 
 released 1.0.10
 
@@ -14,13 +14,13 @@ released 1.0.10
 - Bug Fixes
  - fixed possible crash w/ "stats threads"
 
-** [2010/02/09] Flare client tool is now available
+### [2010/02/09] Flare client tool is now available
 
 [[xurenlu>http://github.com/xurenlu]] wrote client tool for Flare. thx!
 
 please check: http://github.com/xurenlu/flare-manager
 
-** [2009/10/09] 1.0.9 release
+### [2009/10/09] 1.0.9 release
 
 released 1.0.9
 
@@ -47,55 +47,55 @@ released 1.0.9
  - re-set resouce limit when received sighup (this will fix shortage of fd after you dynamically update max-connection)
  - fix segfault caused by removing a node
 
-** [2009/02/03] 1.0.8 release
+### [2009/02/03] 1.0.8 release
 
 released 1.0.8 (very stable)
 
 - fixed random infinite loop and segfault under heavy load
 
-** [2009/01/26] 1.0.7 release
+### [2009/01/26] 1.0.7 release
 
 released 1.0.7 (more and more stable)
 
 - fixed problem caused by thread id overflow
 
-** [2009/01/22] 1.0.6 release
+### [2009/01/22] 1.0.6 release
 
 released 1.0.6 (more stable)
 
 - fixed random assertion error
 
-** [2008/12/03] 1.0.5 release
+### [2008/12/03] 1.0.5 release
 
 released 1.0.5 (stable)
 
 - socket I/O tunings and bug fixes
 
-** [2008/12/03] 1.0.4 release
+### [2008/12/03] 1.0.4 release
 
 released 1.0.4
 
 - MySQL replication bug fixes and socket I/O tweaks
 
-** [2008/11/28] 1.0.3 release
+### [2008/11/28] 1.0.3 release
 
 released 1.0.3
 
 - MySQL replication bug fixes
 
-** [2008/11/28] 1.0.2 release
+### [2008/11/28] 1.0.2 release
 
 released 1.0.2
 
 - added experimental MySQL replication feature (from Flare to MySQL)
 
-** [2008/11/27] 1.0.1 release
+### [2008/11/27] 1.0.1 release
 
 released 1.0.1.
 
 - try node sync command to down node, too
 - fix replication from preparing master to preparing slave
 
-** [2008/11/25] 1.0.0 release
+### [2008/11/25] 1.0.0 release
 
 released 1.0.0.
