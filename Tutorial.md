@@ -1,4 +1,3 @@
-
 ## Starting a node
 
 First of all, start Flare as a single node. And we need to decide data directory in advance. Following examples assume that data directory is "/home/flare".
@@ -28,7 +27,7 @@ Follwing lines are an example for this How To:
     # max thread pool size
     thread-pool-size = 8
 
-You can find details at [[reference>Top/OpenSource/Flare/Document/Reference-en]] page.
+You can find details at [reference](Reference) page.
 
 ### 2. Creating Configuration file (node server)
 
@@ -202,7 +201,7 @@ Please node that we can also access via memcached client libraries.
 
 ## Adding slave nodes
 
-If load is too high w/ only 1 server, or to add redunduncy, adding slave nodes will solve these issue.
+If load is too high w/ only 1 server, or to add redundancy, adding slave nodes will solve these issue.
 
 ### 1. Preparing new server(s)
 
@@ -210,7 +209,7 @@ Please setup server(s) for slave nodes and install Flare.
 
 ### 2. Creating configuration file
 
-Create a configuratoin file (flared.conf) like this:
+Create a configuration file (flared.conf) like this:
 
     # data directory
     data-dir = /home/flare
