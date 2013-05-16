@@ -2,9 +2,10 @@
 
 Flare can behave as MySQL master server w/ following procedure (author just examined this w/ MySQL 5.0.32, MySQL 4.x support is not guranteed):
 
-build Flare w/ --enable-mysql-replication option (Debian package version of Flare is built w/ this option)
+- build Flare w/ --enable-mysql-replication option (Debian package version of Flare is built w/ this option)
+- adding following lines to flared.conf
 
-adding following lines to flared.conf
+flared.conf:
 
     # enable mysql replication feature (just comment this out disables this feature)
     mysql-replication = true
@@ -34,6 +35,8 @@ adding following lines to flared.conf
 
 - publish CHANGE MASTER command to your slave server(s)
 
+mysql:
+
     mysql> CHANGE MASTER TO master_host='flare.example.com',
     master_port=12122,
     master_user='foo',
@@ -42,6 +45,8 @@ adding following lines to flared.conf
 - (Flare skips client authentication so master_user and master_password is ignored)
 
 - start replication
+
+mysql:
 
     mysql> START SLAVE;
 
