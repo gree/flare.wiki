@@ -52,7 +52,7 @@ Dump all the keys in the target node. If partition arguments are specified, only
 
     kill [thread id]
 
-**response
+**response**
 
     OK
 
