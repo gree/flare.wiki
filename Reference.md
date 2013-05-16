@@ -15,53 +15,134 @@
 
 Following options are also available as command line options, and "[dynamic]" options accept runtime updates w/ SIGHUP (reload).
 
-:back-log|backlog parameter for listen() (default=30)
-:daemonize|damonized just after startup
-:data-dir|specify path to data directory [required]
-:log-facility|specify syslog facility (default=none) [dynamic]
-:max-connection|specify max connections (default=128) [dynamic]
-:monitor-threshold|node monitoring error threshold to detect node down (defualt=3) [dynamic]
-:monitor-interval|node monitoring internval (sec) (default=5) [dynamic]
-:monitor-read-timeout|node monitoring timeout (msec) (default=1000) [dynamic]
-:net-read-timeout|network read timeout (sec) (default=600)
-:partition-type|partitioning algorithm type (default=modular)
-:reconstruction-interval|dump interval in usec for each record (affected in case of node reconstruction) (default=0) [dynamic]
-:server-name|server name (default=`hostname -f`)
-:server-port|server port (default=12120)
-:stack-size|stack size of each thread (KB) (default=128)
-:thread-pool-size|max thread pool size (default=5)
+
+**back-log**
+- backlog parameter for listen() (default=30)
+
+**daemonize**
+- damonized just after startup
+
+**data-dir**
+- specify path to data directory [required]
+
+**log-facility**
+- specify syslog facility (default=none) [dynamic]
+
+**max-connection**
+- specify max connections (default=128) [dynamic]
+
+**monitor-threshold**
+- node monitoring error threshold to detect node down (defualt=3) [dynamic]
+
+**monitor-interval**
+- node monitoring internval (sec) (default=5) [dynamic]
+
+**monitor-read-timeout**
+- node monitoring timeout (msec) (default=1000) [dynamic]
+
+**net-read-timeout**
+- network read timeout (sec) (default=600)
+
+**partition-type**
+- partitioning algorithm type (default=modular)
+
+**reconstruction-interval**
+- dump interval in usec for each record (affected in case of node reconstruction) (default=0) [dynamic]
+
+**server-name**
+- server name (default=`hostname -f`)
+
+**server-port**
+- server port (default=12120)
+
+**stack-size**
+- stack size of each thread (KB) (default=128)
+
+**thread-pool-size**
+- max thread pool size (default=5)
 
 ## flared (node server)
 
 ### command line option
 
-:-f/--config|specify path to configuratio file
-:-v/--version|display version and exit
-:-h/--help|display help and exit
+
+**-f/--config**
+- specify path to configuratio file
+
+**-v/--version**
+- display version and exit
+
+**-h/--help**
+- display help and exit
 
 ### configuration file option
 
 Following options are also available as command line options, and "[dynamic]" options accept runtime updates w/ SIGHUP (reload).
 
-:back-log|backlog parameter for listen() (default=30)
-:daemonize|damonized just after startup
-:data-dir|specify path to data directory [required]
-:index-server-name|index server name [required]
-:index-server-port|index server port (default=12120)
-:log-facility|specify syslog facility (default=none) [dynamic]
-:max-connection|max connections (default=128) [dynamic]
-:mutex-slot|lock slot for storage I/O (default=64)
-:net-read-timeout|network read timeout (sec) (default=600)
-:reconstruction-interval|dump interval in usec for each record (affected in case of node reconstruction) (default=0) [dynamic]
-:proxy-cnncurrency|specify proxy request concurrency (default=2)
-:server-name|server name (default=`hostname -f`)
-:server-port|server port (default=12120)
-:server-socket|path to unix domain socket
-:stack-size|stack size of each thread (KB) (default=128)
-:storage-ap|alignment power (default=4)
-:storage-bucket-size|number of buckets (recommends twice of estimated number of records) (default=131071)
-:storage-cache-size|specify size of removed header cache (default=65536)
-:stroage-compress|compress option of storage data (deflate|bz2|tcbs) (default=none)
-:storage-large|specifiy this if you will use large number of data (greater than 4GB) (default=none)
-:storage-type|sepecify storage type (currently "tch" is only available) (default=tch)
-:thread-pool-size|max thread pool size (default=5)
+**back-log**
+- backlog parameter for listen() (default=30)
+
+**daemonize**
+- damonized just after startup
+
+**data-dir**
+- specify path to data directory [required]
+
+**index-server-name**
+- index server name [required]
+
+**index-server-port**
+- index server port (default=12120)
+
+**log-facility**
+- specify syslog facility (default=none) [dynamic]
+
+**max-connection**
+- max connections (default=128) [dynamic]
+
+**mutex-slot**
+- lock slot for storage I/O (default=64)
+
+**net-read-timeout**
+- network read timeout (sec) (default=600)
+
+**reconstruction-interval**
+- dump interval in usec for each record (affected in case of node reconstruction) (default=0) [dynamic]
+
+**proxy-cnncurrency**
+- specify proxy request concurrency (default=2)
+
+**server-name**
+- server name (default=`hostname -f`)
+
+**server-port**
+- server port (default=12120)
+
+**server-socket**
+- path to unix domain socket
+
+**stack-size**
+- stack size of each thread (KB) (default=128)
+
+**storage-ap**
+- alignment power (default=4)
+
+**storage-bucket-size**
+- number of buckets (recommends twice of estimated number of records) (default=131071)
+
+**storage-cache-size**
+- specify size of removed header cache (default=65536)
+
+**stroage-compress**
+- compress option of storage data (deflate
+- bz2
+- tcbs) (default=none)
+
+**storage-large**
+- specifiy this if you will use large number of data (greater than 4GB) (default=none)
+
+**storage-type**
+- sepecify storage type (currently "tch" is only available) (default=tch)
+
+**thread-pool-size**
+- max thread pool size (default=5)
