@@ -1,14 +1,12 @@
 ## Compatibility with memcached
 
-#contents
-
 ### Incompatibility
 
 #### flush_all <expiration time>
 
 Flare does not support expiration time argument of a flush_all command (flush_all command itself is ''supported'').
 
-** Upward compatibility
+### Upward compatibility
 
 Flare supports some extended commands and arguments (not in memcached).
 
