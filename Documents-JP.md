@@ -4,7 +4,7 @@
 - How-to
  - [[チュートリアル|Tutorial JP]]
  - [[MySQL レプリケーション (experimental)|MySQL replication support JP]]
-- [[リファレンス|Reference]] ([[JP|Reference JP]])
+- [[リファレンス|Reference JP]]
  - [[memcachedとの互換性|Compatibility with memcached JP]]
 - [[よくある質問|FAQ JP]]
 
