@@ -1,4 +1,3 @@
-
 ## ソースコードパッケージ
 
 ### 1. Tokyo Cabinetのインストール
@@ -25,7 +24,7 @@
 
 Flareは[[boost|http://www.boost.org/]]を利用しているので、予めこれをインストールしておく必要があります。インストール方法については[[Let's Boostのページ|http://www.kmonos.net/alang/boost/install.html]]がわかりやすいのでこちらをご覧ください。
 
-boostのインストールが完了したらFlareをインストールします。まずは[[ダウンロード>Top/OpenSource/Flare/Download]]から最新版のソースコードパッケージをダウンロードしてください。あとは(繰り返しですが)configure -> make -> make installです(configureオプションについてはご利用の環境に合わせて適宜変更してください)。
+boostのインストールが完了したらFlareをインストールします。まずは[[ダウンロード|Download]]から最新版のソースコードパッケージをダウンロードしてください。あとは(繰り返しですが)configure -> make -> make installです(configureオプションについてはご利用の環境に合わせて適宜変更してください)。
 
     $ wget 'http://labs.gree.jp/data/source/flare-1.0.0.tgz'
     $ tar zxvf flare-1.0.0.tgz
@@ -34,7 +33,7 @@ boostのインストールが完了したらFlareをインストールします�
     $ make
     $ sudo make install
 
-以上でインストールは完了です。起動する前に少しだけ設定が必要なので[[チュートリアル>Top/OpenSource/Flare/Document/Tutorial]]をご覧ください。
+以上でインストールは完了です。起動する前に少しだけ設定が必要なので[[チュートリアル|Tutorial]]をご覧ください。
 
 ## Debianパッケージ
 
@@ -67,4 +66,4 @@ Tokyo CabinetとFlareをインストールする前に、以下の依存パッ�
     $ wget 'http://labs.gree.jp/data/source/flare_1.0.0-1_i386.deb'
     $ sudo dpkg -i flare_1.0.0-1_i386.deb
 
-インストールが無事完了したら[[チュートリアル>Top/OpenSource/Flare/Document/Tutorial]]をご覧ください。
+インストールが無事完了したら[[チュートリアル|Tutorial]]をご覧ください。
