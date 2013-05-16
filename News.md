@@ -16,7 +16,7 @@ released 1.0.10
 
 ### [2010/02/09] Flare client tool is now available
 
-[[xurenlu>http://github.com/xurenlu]] wrote client tool for Flare. thx!
+[xurenlu](http://github.com/xurenlu) wrote client tool for Flare. thx!
 
 please check: http://github.com/xurenlu/flare-manager
 
