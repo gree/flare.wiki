@@ -1,5 +1,6 @@
-
 EN / [JP](News-JP)
+
+[recent news](Home)
 
 ## Old News
 
