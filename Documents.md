@@ -3,6 +3,7 @@ EN / [JP](Documents-JP)
 - [Installation](Installation)
 - [How To](Tutorial)
 - [Reference](Reference)
+ - [Compatibility with memcached](Compatibility)
 - [FAQ](FAQ)
 
 ## Supported Operating Systems
