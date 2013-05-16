@@ -1,8 +1,9 @@
+EN / [JP](Documents-JP)
 
 - [[Installation>Top/OpenSource/Flare/Document/Installation-en]]
 - [[How To>Top/OpenSource/Flare/Document/Tutorial-en]]
 - [[Reference>Top/OpenSource/Flare/Document/Reference-en]]
--- [[Compatibility>Top/OpenSource/Flare/Document/Reference/Compatibility-en]]
+ - [[Compatibility>Top/OpenSource/Flare/Document/Reference/Compatibility-en]]
 - [[FAQ>Top/OpenSource/Flare/Document/FAQ-en]]
 
 ## Supported Operating Systems
