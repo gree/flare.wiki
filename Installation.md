@@ -2,7 +2,7 @@
 
 ### 1. Installation of Tokyo Cabinet
 
-Flare depends on [[Tokyo Cabinet|http://tokyocabinet.sourceforge.net/index.html]]. Installation of Tokyo Cabinet is very simple and see also [[document of Tokyo Cabinet|http://tokyocabinet.sourceforge.net/spex-en.html#installation]].
+Flare depends on [[Tokyo Cabinet|http://fallabs.com/tokyocabinet/]]. Installation of Tokyo Cabinet is very simple and see also [[document of Tokyo Cabinet|http://fallabs.com/tokyocabinet/spex-en.html#installation]].
 
 ### 2. Installation of Flare
 
