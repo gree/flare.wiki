@@ -1,3 +1,5 @@
+[EN](Compatibility with memcached) / JP
+
 ## 非互換部分
 
 ### flush_all <expiration time>
