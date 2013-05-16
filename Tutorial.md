@@ -1,9 +1,9 @@
 
-** Starting a node
+## Starting a node
 
 First of all, start Flare as a single node. And we need to decide data directory in advance. Following examples assume that data directory is "/home/flare".
 
-*** 1. Creating configuration file (index server)
+### 1. Creating configuration file (index server)
 
 Flare should be run w/ one index server (flarei) and one or more node server(s) (flared). First of all, create configuration file for an index server.
 
@@ -30,7 +30,7 @@ Follwing lines are an example for this How To:
 
 You can find details at [[reference>Top/OpenSource/Flare/Document/Reference-en]] page.
 
-*** 2. Creating Configuration file (node server)
+### 2. Creating Configuration file (node server)
 
 Next, we need to create configuration file for a node server. Same as "flarei.conf", it should be already created in /etc if you installed Flare via Debian package, and if not, you need to manually create it (you can also find a sample file in etc/ of a source code package).
 
@@ -66,7 +66,7 @@ Follwing lines are an example for this How To:
     # max number of thread pool
     thread-pool-size = 16
 
-*** 3. Editing /etc/default/flare (Debian package only)
+### 3. Editing /etc/default/flare (Debian package only)
 
 If you installed Flare via Debian package, editing /etc/default/flare is also required.
 
@@ -79,14 +79,14 @@ If you installed Flare via Debian package, editing /etc/default/flare is also re
 
 In this case, DATA_INDEX and DATA_NODE is modified according to flarei.conf and flared.conf (if you created flare*.conf in some other dir, you need to modify CONF_INDEX and CONF_NODE).
 
-*** 4. Configuring syslog (optional)
+### 4. Configuring syslog (optional)
 
 If you want to check log messages, please configure syslog.conf (normally, /etc/syslog.conf, but could be rsyslog.conf or syslog-ng.conf if you use another syslog daeamon). Following lines are typical case (for syslogd):
 
     # Log for flare
     local0.*                /var/log/flare.log
 
-*** 5. Run
+### 5. Run
 
 Now, configuration would be done, and you can run flare anytime like this:
 
@@ -140,7 +140,7 @@ Log messages will be like this (if you configured syslog):
     flared[8607]: [3069975072][NTC][flared.cc:128-startup]   thread_pool_size:    16
     flared[8608]: [3069975072][NTC][app.cc:90-_daemonize] daemon process created -> now i have new pid [8608]
 
-*** 6. Configuring node settings
+### 6. Configuring node settings
 
 Finally, our node server is running! But we still need to configure node settings. Please check node states like this:
 
@@ -200,15 +200,15 @@ This is something similar to we have 1 persistent memcached server. To see if a 
 
 Please node that we can also access via memcached client libraries.
 
-** Adding slave nodes
+## Adding slave nodes
 
 If load is too high w/ only 1 server, or to add redunduncy, adding slave nodes will solve these issue.
 
-*** 1. Preparing new server(s)
+### 1. Preparing new server(s)
 
 Please setup server(s) for slave nodes and install Flare.
 
-*** 2. Creating configuration file
+### 2. Creating configuration file
 
 Create a configuratoin file (flared.conf) like this:
 
@@ -255,7 +255,7 @@ And if you use Debian package, modification of /etc/default/flare is also requir
 
 Please note that RUN_INDEX is set to "no".
 
-*** 3. Checking node state
+### 3. Checking node state
 
 After another node has successfully started, check node states w/ "stats nodes":
 
@@ -286,7 +286,7 @@ Perhapas you will get same result as examples above:
 
 This is of course one of a very important features, but the node is far from slave...so we need to set role of this node to slave.
 
-*** 4. Configuring node settings
+### 4. Configuring node settings
 
 To set role of nodes, use "node role" command:
 
@@ -321,7 +321,7 @@ So, please wait for a couple of minutes after publishing a "node role" command. 
 
 (role of node1.example.com:12121 is updated)
 
-*** 5. Setting access balance
+### 5. Setting access balance
 
 List of "stats nodes" shows that role of node1.example.com:12121 is shifted to master, but also shows that balance is set to 0. So all the requests through other proxy nodes are not balanced to this node. So we need to send another "node role" command like this:
 
@@ -329,15 +329,15 @@ List of "stats nodes" shows that role of node1.example.com:12121 is shifted to m
 
 In this case, get requests is balanced to node1.example.com:12121 twrice of flare.example.com:12121.
 
-** Adding a master node
+## Adding a master node
 
 Adding slave nodes solve some kind of problems, but if the amount of records is getting huge, we need to partition master servers. In other words, adding master servers and slave servers will solve almost all kind of problems around scalability.
 
-*** 1. Preparing new server(s)
+### 1. Preparing new server(s)
 
 Please setup server(s) for slave nodes and install Flare, and create configuration file just like slave servers.
 
-*** 2. Configuring node settings
+### 2. Configuring node settings
 
 Adding master is also done w/ "node role" command:
 
@@ -359,13 +359,13 @@ In this state, Flare behaves like as follows:
 - active master(s) replicate subsequent data to node2.example.com:12121 (not all data, but only suitable data for new partition).
 - a preparing master dumps suitable data from all active server(s)
 
-*** 3. Adding slave nodes (optional)
+### 3. Adding slave nodes (optional)
 
 You can add slave node(s) to preparing master, too. If you want to add a slave node (node3.example.com:12121) to node2.example.com:12121, send "node role" command like this:
 
     node role node3.example.com 12121 slave 1 1
 
-*** 4. Setting state
+### 4. Setting state
 
 In case of adding a new master node, state of the node is not automatically shifted (not like adding a new slave node) because this will cause unintentinal load to a new master node. So we should shift state of the node manually after dump completed w/ "node state" command.
 
@@ -373,7 +373,7 @@ In case of adding a new master node, state of the node is not automatically shif
 
 To see if dump is complete or not, please send "stats threads" and check "op" items and find "dump". If no "op:dump" founds, dump should complete (please see also "curr_items" of "stats" command, too).
 
-** Adding proxy node(s)
+## Adding proxy node(s)
 
 Proxy node just proxy all the requests to suitable server(s) according to current node states. This will cause that question about meaning of this kind of nodes, but this is important in some cases.
 
@@ -391,7 +391,7 @@ A local proxy node always select suitable node to access, and reduce tcp connect
     |              +--------+|                  +-------+
     +------------------------+
 
-*** Deleting a node
+### Deleting a node
 
 If you want to remove a node, following procedure is recommended (in this case, we try to remove node1.example.com:12121).
 
@@ -405,7 +405,7 @@ And then, send "node remove" command:
 
     node remove node1.example.com 12121
 
-** MySQL replication support (very experimental)
+## MySQL replication support (very experimental)
 
 Flare can behave as MySQL master server w/ following procedure (author just examined this w/ MySQL 5.0.32, MySQL 4.x support is not guranteed):
 
@@ -451,7 +451,7 @@ Flare can behave as MySQL master server w/ following procedure (author just exam
 
     mysql> START SLAVE;
 
-*** notice
+### notice
 
 - Flare currently does not have binlog (so past data is not replicated)
 - Flare skips client authentication
