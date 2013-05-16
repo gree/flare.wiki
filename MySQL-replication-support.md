@@ -1,4 +1,4 @@
-## MySQL replication support (very experimental)
+(very experimental)
 
 Flare can behave as MySQL master server w/ following procedure (author just examined this w/ MySQL 5.0.32, MySQL 4.x support is not guranteed):
 
