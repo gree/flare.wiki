@@ -1,3 +1,5 @@
+EN / [JP](FAQ JP)
+
 ## index server seems to be Single Point Of Failure
 
 It's true and considered as future tasks, but actally down of index server is not so critical. All required data is stored at /path/to/data/dir/flare.xml, so if index server is down, please calm down and restart server or process and everything is ok.
