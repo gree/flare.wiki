@@ -2,11 +2,11 @@
 
 ### 1. Installation of Tokyo Cabinet
 
-Flare depends on [Tokyo Cabinet|http://tokyocabinet.sourceforge.net/index.html]. Installation of Tokyo Cabinet is very simple and see also [document of Tokyo Cabinet|http://tokyocabinet.sourceforge.net/spex-en.html#installation].
+Flare depends on [[Tokyo Cabinet|http://tokyocabinet.sourceforge.net/index.html]]. Installation of Tokyo Cabinet is very simple and see also [[document of Tokyo Cabinet|http://tokyocabinet.sourceforge.net/spex-en.html#installation]].
 
 ### 2. Installation of Flare
 
-Flare also depends on [boost|http://www.boost.org/], so please install boost in advance.
+Flare also depends on [[boost|http://www.boost.org/]], so please install boost in advance.
 
 Installation of Flare itself is also simple ("configure -> make -> make install" will do).
 
@@ -19,7 +19,7 @@ Installation of Flare itself is also simple ("configure -> make -> make install"
 
 (adjust configure options to your installation path)
 
-Some configuration is required before running, so please check [How To>Top/OpenSource/Flare/Document/Tutorial-en].
+Some configuration is required before running, so please check [[How To>Top/OpenSource/Flare/Document/Tutorial-en]].
 
 ## From Debina package
 
@@ -38,7 +38,7 @@ like:
 
 ### 2. Installation of Tokyo Cabinet
 
-[Download>Top/OpenSource/Flare/Download-en] deb files according to your architecture (i386 or amd64), and "dpkg -i".
+[[Download>Top/OpenSource/Flare/Download-en]] deb files according to your architecture (i386 or amd64), and "dpkg -i".
 
  $ wget 'http://labs.gree.jp/data/source/tokyocabinet-dev_1.3.20-1_i386.deb
  $ sudo dpkg -i tokyocabinet-dev_1.3.20-1_i386.deb
@@ -50,4 +50,4 @@ It's also simple:
  $ wget 'http://labs.gree.jp/data/source/flare_1.0.5-1_i386.deb
  $ sudo dpkg -i flare_1.0.5-1_i386.deb
 
-and please see also [How To|Tutorial].
+and please see also [[How To|Tutorial]].
