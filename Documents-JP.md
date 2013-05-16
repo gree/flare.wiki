@@ -1,6 +1,6 @@
 [EN](Documents) / JP
 
-- [[インストール|Installation]]
+- [[インストール|Installation]] ([[JP|Installation JP]])
 - [[チュートリアル|Tutorial]]
 - [[リファレンス|Reference]]
  - [[memcachedとの互換性|Compatibility with memcached]]
