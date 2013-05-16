@@ -11,7 +11,7 @@ Flare is a distributed, and persistent key-value storage compatible with [memcac
 - request proxy (you can always get same result regardless of servers you connect to, so you can think of a flare cluster as one big key-value storage)
 - over 256 bytes keys, and over 1M bytes values are available
 
-Flare is free software base on [[GNU GENERAL PUBLIC LICENSE Version 2>http://www.gnu.org/licenses/gpl-2.0.html]].
+Flare is free software base on [GNU GENERAL PUBLIC LICENSE Version 2](http://www.gnu.org/licenses/gpl-2.0.html).
 
 - [Download](Download-en) (latest version: 1.0.17.1)
 - [Source Code Repository (github)](http://github.com/gree/flare/tree)
@@ -23,19 +23,17 @@ Flare is free software base on [[GNU GENERAL PUBLIC LICENSE Version 2>http://www
 
 released 1.0.17.1
 
-- 1.0.17.1
+**1.0.17.1**
 -- feature updates
 --- flarei: sanity check the thread_type value in flare.xml
 -- bug fixes
 --- fixed a duplicate thread id issue
 
-
-*** [2013/02/18] 1.0.17 release [#cbfd370c]
+### [2013/02/18] 1.0.17 release
 
 released 1.0.17
 
-**** 1.0.17 [#h97ec284]
-
+**1.0.17**
 - Feature updates:
 -- added support for Kyoto cabinet
 -- binary protocol implementation and input tests
@@ -43,22 +41,20 @@ released 1.0.17
 -- migration from gethostbyname to getaddrinfo
 -- integrated valgrind memory tests
 -- added over 2000 unit tests
- 
 - Bug fixes:
 -- various fixes under BSD
 -- append does not reset the stored flag anymore
 -- fixes for input validation
 
-*** [2013/01/21] 1.0.16.1 release [#bba2b418]
+### [2013/01/21] 1.0.16.1 release
 
 released 1.0.16.1
 
-**** 1.0.16.1 [#l0b2c5aa]
-
+**1.0.16.1**
 - Bug Fix
 -- fixed a rare race condition which could lead a replication process to end prematurely.
 
-*** [2012/10/16] 1.0.16 release [#o265fe39]
+### [2012/10/16] 1.0.16 release
 
 released 1.0.16
 
