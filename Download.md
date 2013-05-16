@@ -1,4 +1,3 @@
-
 #contents
 
 ## 1.0.17.1
@@ -9,7 +8,6 @@
 
 - i386
  - [Flare](http://labs.gree.jp/data/source/flare_1.0.17-2+squeeze1_i386.deb)
-
 - amd64
  - [Flare](http://labs.gree.jp/data/source/flare_1.0.17-2+squeeze1_amd64.deb)
 
@@ -21,7 +19,6 @@
 
 - i386
  - [Flare](http://labs.gree.jp/data/source/flare_1.0.17-1+squeeze1_i386.deb)
-
 - amd64
  - [Flare](http://labs.gree.jp/data/source/flare_1.0.17-1+squeeze1_amd64.deb)
 
@@ -33,7 +30,6 @@
 
 - i386
  - [Flare](http://labs.gree.jp/data/source/flare_1.0.16-2~squeeze_i386.deb)
-
 - amd64
  - [Flare](http://labs.gree.jp/data/source/flare_1.0.16-2~squeeze_amd64.deb)
 
@@ -45,7 +41,6 @@
 
 - i386
  - [Flare](http://labs.gree.jp/data/source/flare_1.0.16-1~squeeze_amd64.deb)
-
 - amd64
  - [Flare](http://labs.gree.jp/data/source/flare_1.0.16-1~squeeze_amd64.deb)
 
@@ -58,7 +53,6 @@
 - i386
  - [Flare](http://labs.gree.jp/data/source/flare_1.0.12-1_i386.deb)
  - [Tokyo Cabinet (1.4.46)](http://labs.gree.jp/data/source/tokyocabinet-dev_1.4.46-1_i386.deb) ([Tokyo Cabinet Source Code Package](http://1978th.net/tokyocabinet/tokyocabinet-1.4.46.tar.gz))
-
 - amd64
  - [Flare](http://labs.gree.jp/data/source/flare_1.0.12-1_amd64.deb)
  - [Tokyo Cabinet (1.4.46)](http://labs.gree.jp/data/source/tokyocabinet-dev_1.4.46-1_amd64.deb) ([Tokyo Cabinet Source Code Package](http://1978th.net/tokyocabinet/tokyocabinet-1.4.46.tar.gz))
@@ -72,7 +66,6 @@
 - i386
  - [Flare](http://labs.gree.jp/data/source/flare_1.0.11-1_i386.deb)
  - [Tokyo Cabinet (1.4.46)](http://labs.gree.jp/data/source/tokyocabinet-dev_1.4.46-1_i386.deb) ([Tokyo Cabinet Source Code Package](http://1978th.net/tokyocabinet/tokyocabinet-1.4.46.tar.gz))
-
 - amd64
  - [Flare](http://labs.gree.jp/data/source/flare_1.0.11-1_amd64.deb)
  - [Tokyo Cabinet (1.4.46)](http://labs.gree.jp/data/source/tokyocabinet-dev_1.4.46-1_amd64.deb) ([Tokyo Cabinet Source Code Package](http://1978th.net/tokyocabinet/tokyocabinet-1.4.46.tar.gz))
@@ -86,7 +79,6 @@
 - i386
  - [Flare](http://labs.gree.jp/data/source/flare_1.0.10-1_i386.deb)
  - [Tokyo Cabinet (1.4.46)](http://labs.gree.jp/data/source/tokyocabinet-dev_1.4.46-1_i386.deb) ([Tokyo Cabinet Source Code Package](http://1978th.net/tokyocabinet/tokyocabinet-1.4.46.tar.gz))
-
 - amd64
  - [Flare](http://labs.gree.jp/data/source/flare_1.0.10-1_amd64.deb)
  - [Tokyo Cabinet (1.4.46)](http://labs.gree.jp/data/source/tokyocabinet-dev_1.4.46-1_amd64.deb) ([Tokyo Cabinet Source Code Package](http://1978th.net/tokyocabinet/tokyocabinet-1.4.46.tar.gz))
@@ -100,7 +92,6 @@
 - i386
  - [Flare](http://labs.gree.jp/data/source/flare_1.0.9-1_i386.deb)
  - [Tokyo Cabinet (1.4.34)](http://labs.gree.jp/data/source/tokyocabinet-dev_1.4.34-1_i386.deb) ([Tokyo Cabinet Source Code Package](http://1978th.net/tokyocabinet/tokyocabinet-1.4.34.tar.gz))
-
 - amd64
  - [Flare](http://labs.gree.jp/data/source/flare_1.0.9-1_amd64.deb)
  - [Tokyo Cabinet (1.4.34)](http://labs.gree.jp/data/source/tokyocabinet-dev_1.4.34-1_amd64.deb) ([Tokyo Cabinet Source Code Package](http://1978th.net/tokyocabinet/tokyocabinet-1.4.34.tar.gz))
@@ -114,7 +105,6 @@
 - i386
  - [Flare](http://labs.gree.jp/data/source/flare_1.0.8-1_i386.deb)
  - [Tokyo Cabinet (1.4.3)](http://labs.gree.jp/data/source/tokyocabinet-dev_1.4.3-1_i386.deb) ([Tokyo Cabinet Source Code Package](http://tokyocabinet.sourceforge.net/tokyocabinet-1.4.3.tar.gz))
-
 - amd64
  - [Flare](http://labs.gree.jp/data/source/flare_1.0.8-1_amd64.deb)
  - [Tokyo Cabinet (1.4.3)](http://labs.gree.jp/data/source/tokyocabinet-dev_1.4.3-1_amd64.deb) ([Tokyo Cabinet Source Code Package](http://tokyocabinet.sourceforge.net/tokyocabinet-1.4.3.tar.gz))
@@ -128,7 +118,6 @@
 - i386
  - [Flare](http://labs.gree.jp/data/source/flare_1.0.7-1_i386.deb)
  - [Tokyo Cabinet (1.3.20)](http://labs.gree.jp/data/source/tokyocabinet-dev_1.3.20-1_i386.deb) ([Tokyo Cabinet Source Code Package](http://tokyocabinet.sourceforge.net/tokyocabinet-1.3.20.tar.gz))
-
 - amd64
  - [Flare](http://labs.gree.jp/data/source/flare_1.0.7-1_amd64.deb)
  - [Tokyo Cabinet (1.3.20)](http://labs.gree.jp/data/source/tokyocabinet-dev_1.3.20-1_amd64.deb) ([Tokyo Cabinet Source Code Package](http://tokyocabinet.sourceforge.net/tokyocabinet-1.3.20.tar.gz))
@@ -142,7 +131,6 @@
 - i386
  - [Flare](http://labs.gree.jp/data/source/flare_1.0.6-1_i386.deb)
  - [Tokyo Cabinet (1.3.20)](http://labs.gree.jp/data/source/tokyocabinet-dev_1.3.20-1_i386.deb) ([Tokyo Cabinet Source Code Package](http://tokyocabinet.sourceforge.net/tokyocabinet-1.3.20.tar.gz))
-
 - amd64
  - [Flare](http://labs.gree.jp/data/source/flare_1.0.6-1_amd64.deb)
  - [Tokyo Cabinet (1.3.20)](http://labs.gree.jp/data/source/tokyocabinet-dev_1.3.20-1_amd64.deb) ([Tokyo Cabinet Source Code Package](http://tokyocabinet.sourceforge.net/tokyocabinet-1.3.20.tar.gz))
@@ -156,7 +144,6 @@
 - i386
  - [Flare](http://labs.gree.jp/data/source/flare_1.0.5-1_i386.deb)
  - [Tokyo Cabinet (1.3.20)](http://labs.gree.jp/data/source/tokyocabinet-dev_1.3.20-1_i386.deb) ([Tokyo Cabinet Source Code Package](http://tokyocabinet.sourceforge.net/tokyocabinet-1.3.20.tar.gz))
-
 - amd64
  - [Flare](http://labs.gree.jp/data/source/flare_1.0.5-1_amd64.deb)
  - [Tokyo Cabinet (1.3.20)](http://labs.gree.jp/data/source/tokyocabinet-dev_1.3.20-1_amd64.deb) ([Tokyo Cabinet Source Code Package](http://tokyocabinet.sourceforge.net/tokyocabinet-1.3.20.tar.gz))
@@ -170,7 +157,6 @@
 - i386
  - [Flare](http://labs.gree.jp/data/source/flare_1.0.4-1_i386.deb)
  - [Tokyo Cabinet (1.3.20)](http://labs.gree.jp/data/source/tokyocabinet-dev_1.3.20-1_i386.deb) ([Tokyo Cabinet Source Code Package](http://tokyocabinet.sourceforge.net/tokyocabinet-1.3.20.tar.gz))
-
 - amd64
  - [Flare](http://labs.gree.jp/data/source/flare_1.0.4-1_amd64.deb)
  - [Tokyo Cabinet (1.3.20)](http://labs.gree.jp/data/source/tokyocabinet-dev_1.3.20-1_amd64.deb) ([Tokyo Cabinet Source Code Package](http://tokyocabinet.sourceforge.net/tokyocabinet-1.3.20.tar.gz))
@@ -184,7 +170,6 @@
 - i386
  - [Flare](http://labs.gree.jp/data/source/flare_1.0.3-1_i386.deb)
  - [Tokyo Cabinet (1.3.20)](http://labs.gree.jp/data/source/tokyocabinet-dev_1.3.20-1_i386.deb) ([Tokyo Cabinet Source Code Package](http://tokyocabinet.sourceforge.net/tokyocabinet-1.3.20.tar.gz))
-
 - amd64
  - [Flare](http://labs.gree.jp/data/source/flare_1.0.3-1_amd64.deb)
  - [Tokyo Cabinet (1.3.20)](http://labs.gree.jp/data/source/tokyocabinet-dev_1.3.20-1_amd64.deb) ([Tokyo Cabinet Source Code Package](http://tokyocabinet.sourceforge.net/tokyocabinet-1.3.20.tar.gz))
@@ -198,7 +183,6 @@
 - i386
  - [Flare](http://labs.gree.jp/data/source/flare_1.0.2-1_i386.deb)
  - [Tokyo Cabinet (1.3.20)](http://labs.gree.jp/data/source/tokyocabinet-dev_1.3.20-1_i386.deb) ([Tokyo Cabinet Source Code Package](http://tokyocabinet.sourceforge.net/tokyocabinet-1.3.20.tar.gz))
-
 - amd64
  - [Flare](http://labs.gree.jp/data/source/flare_1.0.2-1_amd64.deb)
  - [Tokyo Cabinet (1.3.20)](http://labs.gree.jp/data/source/tokyocabinet-dev_1.3.20-1_amd64.deb) ([Tokyo Cabinet Source Code Package](http://tokyocabinet.sourceforge.net/tokyocabinet-1.3.20.tar.gz))
@@ -212,7 +196,6 @@
 - i386
  - [Flare](http://labs.gree.jp/data/source/flare_1.0.1-1_i386.deb)
  - [Tokyo Cabinet (1.3.20)](http://labs.gree.jp/data/source/tokyocabinet-dev_1.3.20-1_i386.deb) ([Tokyo Cabinet Source Code Package](http://tokyocabinet.sourceforge.net/tokyocabinet-1.3.20.tar.gz))
-
 - amd64
  - [Flare](http://labs.gree.jp/data/source/flare_1.0.1-1_amd64.deb)
  - [Tokyo Cabinet (1.3.20)](http://labs.gree.jp/data/source/tokyocabinet-dev_1.3.20-1_amd64.deb) ([Tokyo Cabinet Source Code Package](http://tokyocabinet.sourceforge.net/tokyocabinet-1.3.20.tar.gz))
@@ -226,7 +209,6 @@
 - i386
  - [Flare](http://labs.gree.jp/data/source/flare_1.0.0-1_i386.deb)
  - [Tokyo Cabinet (1.3.20)](http://labs.gree.jp/data/source/tokyocabinet-dev_1.3.20-1_i386.deb) ([Tokyo Cabinet Source Code Package](http://tokyocabinet.sourceforge.net/tokyocabinet-1.3.20.tar.gz))
-
 - amd64
  - [Flare](http://labs.gree.jp/data/source/flare_1.0.0-1_amd64.deb)
  - [Tokyo Cabinet (1.3.20)](http://labs.gree.jp/data/source/tokyocabinet-dev_1.3.20-1_amd64.deb) ([Tokyo Cabinet Source Code Package](http://tokyocabinet.sourceforge.net/tokyocabinet-1.3.20.tar.gz))
