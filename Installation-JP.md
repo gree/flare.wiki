@@ -2,7 +2,7 @@
 
 ### 1. Tokyo Cabinetのインストール
 
-まずはFlareがストレージエンジンとして利用させていただいている[[Tokyo Cabinet|http://tokyocabinet.sourceforge.net/]]をインストールします。詳細については[[Tokyo Cabinetのドキュメント|http://tokyocabinet.sourceforge.net/spex-ja.html#installation]]を参照してください。
+まずはFlareがストレージエンジンとして利用させていただいている[[Tokyo Cabinet|http://fallabs.com/tokyocabinet/]]をインストールします。詳細については[[Tokyo Cabinetのドキュメント|http://fallabs.com/tokyocabinet/spex-en.html#installation]]を参照してください。
 
 まずは
 
