@@ -1,4 +1,4 @@
-[[Download]] / [[Documents]] / [[FAQ]]
+[[Download]] | [[Documents]] | [[FAQ]]
 
 ***
 
