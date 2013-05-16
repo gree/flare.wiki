@@ -58,7 +58,7 @@ released 1.0.16.1
 
 released 1.0.16
 
-**** 1.0.16 [#k69d31b0]
+**** 1.0.16
 
 - Feature Updates
 -- add --noreply-window-limit (default=0) for high latency network
@@ -68,7 +68,7 @@ released 1.0.16
 -- fix thread safety of utility functions
 -- fix reconstruction-bwlimit option
 
-**** 1.0.15 [#x770636b]
+**** 1.0.15
 
 - Feature Updates
 -- added --key-hash-algorithm option (default=simple)
@@ -78,7 +78,7 @@ released 1.0.16
 -- fix wrong post proxy destination during dynamic patition creation
 -- fix unintentional thread triggering
 
-**** 1.0.14 [#i7dec646]
+**** 1.0.14
 
 - Feature Updates
 -- added 'stats threads queue' op
@@ -91,7 +91,7 @@ released 1.0.16
 -- fix double unlock (which causes dead lock)
 -- fix dump error handling (tc iteration returns error in some rare cases)
 
-**** 1.0.13 [#c542cd5d]
+**** 1.0.13
 
 - Feature Updates
 -- added 'show variables' op
@@ -104,7 +104,7 @@ released 1.0.16
 -- fix possible node map corruption, happens when non-existent nodes are passed to remove_node()
 -- fix segfault (cased by multi get w/ same keys (like "get key1 key1 key1"), w/ concurrent expiration)
 
-*** [2011/03/01] 1.0.12 release [#n9eb20ce]
+### [2011/03/01] 1.0.12 release
 
 released 1.0.12
 
@@ -112,7 +112,7 @@ released 1.0.12
 -- fix replication bug (esp.important when reconstructing nodes)
 -- fix error handling in "keys" op
 
-*** [2010/11/20] 1.0.11 release [#j7cb38a0]
+### [2010/11/20] 1.0.11 release
 
 released 1.0.11
 
@@ -124,4 +124,4 @@ released 1.0.11
 -- fix possible dead locks (could happen when activating new master node under heavy load)
 -- suppress bogus master reconstruction, happens when slave is promoted to master
 
-([[Old News>Top/OpenSource/Flare/News-en]])
+[Old News](News-en)
