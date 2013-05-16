@@ -2,7 +2,7 @@
 
 - [[インストール|Installation JP]]
 - How-to
- - [[チュートリアル|Tutorial]] ([[JP|Tutorial JP]])
+ - [[チュートリアル|Tutorial JP]]
  - [[MySQL replication (experimental)|MySQL replication support JP]]
 - [[リファレンス|Reference]] ([[JP|Reference JP]])
  - [[memcachedとの互換性|Compatibility with memcached]] ([[JP|Compatibility with memcached JP]])
