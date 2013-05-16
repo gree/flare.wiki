@@ -1,4 +1,3 @@
-
 ## 非互換部分
 
 ### flush_all <expiration time>
@@ -183,7 +182,7 @@ Flareはリクエストをproxyする際に、コマンドの先頭に
 
      <node key1,node key2,...>
 
-という形で内部的にproxyリストを付加します(主に循環参照防止が目的です)。例えばgetの場合は
+という形で内部的にproxyリストを付加します(主に循環防止が目的です)。例えばgetの場合は
 
      <node3.example.com:12121>get key1
 
