@@ -1,4 +1,5 @@
-# Flare #
+
+# Flare
 
 Flare is a distributed, and persistent key-value storage compatible with [memcached](http://www.danga.com/memcached/), with several additional features (as follows):
 
@@ -13,11 +14,11 @@ Flare is a distributed, and persistent key-value storage compatible with [memcac
 
 Flare is free software base on [[GNU GENERAL PUBLIC LICENSE Version 2>http://www.gnu.org/licenses/gpl-2.0.html]].
 
-* - [[Download>Top/OpenSource/Flare/Download-en]] (latest version: 1.0.17.1)
-- [[Source Code Repository (github)>http://github.com/gree/flare/tree]]
-- [[Documents>Top/OpenSource/Flare/Document-en]]
+- [Download](Download-en) (latest version: 1.0.17.1)
+- [Source Code Repository (github)](http://github.com/gree/flare/tree)
+- [Documents](Document-en)
 
-** News [#ma26d12d]
+## News
 
 *** [2013/04/16] 1.0.17.1 release [#f6749e35]
 
