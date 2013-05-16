@@ -24,10 +24,10 @@ Flare is free software base on [GNU GENERAL PUBLIC LICENSE Version 2](http://www
 released 1.0.17.1
 
 **1.0.17.1**
--- feature updates
---- flarei: sanity check the thread_type value in flare.xml
--- bug fixes
---- fixed a duplicate thread id issue
+- feature updates
+-- flarei: sanity check the thread_type value in flare.xml
+- bug fixes
+-- fixed a duplicate thread id issue
 
 ### [2013/02/18] 1.0.17 release
 
@@ -58,45 +58,37 @@ released 1.0.16.1
 
 released 1.0.16
 
-**** 1.0.16
-
+**1.0.16**
 - Feature Updates
 -- add --noreply-window-limit (default=0) for high latency network
-
 - Bug Fixes
 -- fix connection::readline() to check the last character of a read buffer
 -- fix thread safety of utility functions
 -- fix reconstruction-bwlimit option
 
-**** 1.0.15
-
+**1.0.15**
 - Feature Updates
 -- added --key-hash-algorithm option (default=simple)
 --- (only applicable for new or single-partition clusters)
-
 - Bug Fixes
 -- fix wrong post proxy destination during dynamic patition creation
 -- fix unintentional thread triggering
 
-**** 1.0.14
-
+**1.0.14**
 - Feature Updates
 -- added 'stats threads queue' op
 -- added 'shutdown' op (for graceful shutdown)
 -- added --max-total-thread-queue option (default=0 (unlimited))
 -- added --proxy-prior-netmask option
 -- added --storage-dfunit (support for dynamic defragmentation)
-
 - Bug Fixes
 -- fix double unlock (which causes dead lock)
 -- fix dump error handling (tc iteration returns error in some rare cases)
 
-**** 1.0.13
-
+**1.0.13**
 - Feature Updates
 -- added 'show variables' op
 -- added reconstruction-bwlimit option (node server only, in KB)
-
 - Bug Fixes
 -- set default values to keep compatibility w/ older index servers
 -- fix bug of replication inconsistency
