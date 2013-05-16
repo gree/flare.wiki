@@ -80,7 +80,7 @@
 
 下記のオプションは何れもコマンドラインでも指定可能です。また、[dynamic]と記述されているものはreload(SIGHUP)により動的に変更可能です。
 
-また、storage-ap/storage-bucket-size/storage-largeについては[[Tokyo Cabinetのドキュメントの「ハッシュデータベースのチューニング」>http://1978th.net/tokyocabinet/spex-ja.html#tips]]もご覧ください。
+また、storage-ap/storage-bucket-size/storage-largeについては[[Tokyo Cabinetのドキュメントの「ハッシュデータベースのチューニング」|http://fallabs.com/tokyocabinet/spex-ja.html#tips]]もご覧ください。
 
 
 **back-log**
