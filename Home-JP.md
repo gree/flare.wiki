@@ -17,7 +17,7 @@ Flareは[memcached](http://www.danga.com/memcached/)互換の分散key-valueス�
 
 現在[GNU GENERAL PUBLIC LICENSE Version 2](http://www.gnu.org/licenses/gpl-2.0.html)に基づいてオープンソースソフトウェアとして公開しています。
 
-- [ダウンロード](Download-JP) (latest version: 1.0.17)
+- [ダウンロード](Download) (latest version: 1.0.17)
 - [ソースコードリポジトリ(github)](http://github.com/gree/flare/tree)
 - [ドキュメント](Document-JP)
 
