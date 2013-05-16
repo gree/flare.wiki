@@ -2,7 +2,7 @@
 
 Flare can behave as MySQL master server w/ following procedure (author just examined this w/ MySQL 5.0.32, MySQL 4.x support is not guranteed):
 
-- build Flare with --enable-mysql-replication option (Debian package version of Flare is built with this option)
+- build Flare with enable-mysql-replication option (Debian package version of Flare is built with this option)
 - adding following lines to flared.conf
 
     # enable mysql replication feature (just comment this out disables this feature)
