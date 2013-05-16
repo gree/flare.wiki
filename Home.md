@@ -1,4 +1,4 @@
-EN / [JP](wiki/Home/JP)
+EN / [JP](wiki/Home-JP)
 
 ## Flare
 
