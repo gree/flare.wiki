@@ -1,4 +1,4 @@
-## ドキュメント
+[EN](Documents) / JP
 
 - [[インストール|Document/Installation]]
 - [[チュートリアル|Document/Tutorial]]
