@@ -1,6 +1,6 @@
 [EN](Home) / JP
 
-## Flare
+***
 
 Flareは[memcached](http://www.danga.com/memcached/)互換の分散key-valueストレージサーバです。ただし、memcachedには無い多くの機能がサーバ側に追加されています:
 
