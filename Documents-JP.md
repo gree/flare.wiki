@@ -1,10 +1,10 @@
 [EN](Documents) / JP
 
 - [[インストール|Installation]] ([[JP|Installation JP]])
-- [[チュートリアル|Tutorial]]
-- [[リファレンス|Reference]]
- - [[memcachedとの互換性|Compatibility with memcached]]
-- [[よくある質問|FAQ]]
+- [[チュートリアル|Tutorial]] ([[JP|Tutorial JP]])
+- [[リファレンス|Reference]] ([[JP|Reference JP]])
+ - [[memcachedとの互換性|Compatibility with memcached]] ([[JP|Compatibility with memcached JP]])
+- [[よくある質問|FAQ]] ([[JP|FAQ]])
 
 ## 対応環境
 
