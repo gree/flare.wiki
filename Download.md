@@ -1,7 +1,6 @@
-
 ## 1.0.17.1
 
-- [Source Code Package](http://labs.gree.jp/data/source/flare-1.0.17.1.zip)
+- [Source Code Package](http://gree.github.io/flare/files/flare-1.0.17.1.zip)
 
 ### Debian Package (squeeze)
 - i386
