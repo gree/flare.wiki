@@ -1,4 +1,4 @@
-[[Download|Download]] / [[Documents|Documents JP]] / [[FAQ|FAQ JP]]
+[[Download|Download]] | [[Documents|Documents JP]] | [[FAQ|FAQ JP]]
 
 ***
 
