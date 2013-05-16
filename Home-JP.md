@@ -19,7 +19,7 @@ Flareは[memcached](http://www.danga.com/memcached/)互換の分散key-valueス�
 
 - [ダウンロード](Download) (latest version: 1.0.17)
 - [ソースコードリポジトリ(github)](http://github.com/gree/flare/tree)
-- [ドキュメント](Document-JP)
+- [ドキュメント](Documents-JP)
 
 ## ニュース
 
