@@ -1,0 +1,66 @@
+* リファレンス [#p22beadf]
+
+** flarei (インデックスサーバ) [#x1b953a7]
+
+*** コマンドラインオプション [#t2f0499a]
+
+:-f/--config|設定ファイルへのパスを指定します
+:-v/--version|バージョン番号を表示して終了します
+:-h/--help|コマンドラインヘルプを表示して終了します
+
+*** 設定ファイルオプション [#m15b3306]
+
+下記のオプションは何れもコマンドラインでも指定可能です。また、[dynamic]と記述されているものはreload(SIGHUP)により動的に変更可能です。
+
+:back-log|listen()システムコールへのback logパラメータの値を指定します (default=30)
+:daemonize|起動時にdaemon化します (default=false)
+:data-dir|データディレクトリへのパスを指定します [required]
+:log-facility|syslogファシリティを指定します (default=none) [dynamic]
+:max-connection|最大接続数を指定します (default=128) [dynamic]
+:monitor-threshold|ノードダウンと判定するための監視アクセス回数を指定します (default=3) [dynamic]
+:monitor-interval|ノード監視間隔を指定します(秒) (default=5) [dynamic]
+:monitor-read-timeout|ノード監視時のタイムアウトを指定します(ミリ秒) (default=1000) [dynamic]
+:net-read-timeout|ネットワーク接続時の(サーバ側の)read待ちタイムアウトを指定します (sec) (default=600)
+:partition-type|keyの分散メソッドを指定します (1.0.9現在はmodularのみサポート) (default=modular)
+:server-name|インデックスサーバ名を指定します (default=`hostname -f`)
+:server-port|インデックスサーバポートを指定します (default=12120)
+:server-socket|Unix Domain Socketを利用する場合のパス名を指定します
+:stack-size|スレッドスタックサイズを指定します(KB) (default=128)
+:thread-pool-size|スレッドプールの最大数を指定します (default=5)
+
+** flared (ノードサーバ) [#f701684a]
+
+*** コマンドラインオプション [#c17220f2]
+
+:-f/--config|設定ファイルへのパスを指定します
+:-v/--version|バージョン番号を表示して終了します
+:-h/--help|コマンドラインヘルプを表示します
+
+*** 設定ファイルオプション [#k39663c7]
+
+下記のオプションは何れもコマンドラインでも指定可能です。また、[dynamic]と記述されているものはreload(SIGHUP)により動的に変更可能です。
+
+また、storage-ap/storage-bucket-size/storage-largeについては[[Tokyo Cabinetのドキュメントの「ハッシュデータベースのチューニング」>http://1978th.net/tokyocabinet/spex-ja.html#tips]]もご覧ください。
+
+:back-log|listen()システムコールへのback logパラメータの値を指定します (default=30)
+:daemonize|起動時にdaemon化します (default=false)
+:data-dir|データディレクトリへのパスを指定します [required]
+:index-server-name|インデックスサーバ名を指定します [required]
+:index-server-port|インデックスサーバポートを指定します (default=12120)
+:log-facility|syslogファシリティを指定します (default=none) [dynamic]
+:max-connection|最大接続数を指定します (default=128) [dynamic]
+:mutex-slot|ストレージI/O時のロックスロット数を指定します (default=64)
+:net-read-timeout|ネットワーク接続時の(サーバ側の)read待ちタイムアウトを指定します (sec) (default=600)
+:proxy-concurrency|各ノードサーバへのproxyスレッド数を指定します (default=2)
+:reconstruction-interval|masterあるいはslave構築時に実行されるアップデート1回毎のウェイトを指定します (usec) (default=0) [dynamic]
+:server-name|ノードサーバ名を指定します (default=`hostname -f`)
+:server-port|ノードサーバポートを指定します (default=12120)
+:server-socket|Unix Domain Socketを利用する場合のパス名を指定します
+:stack-size|スレッドスタックサイズを指定します(KB) (default=128)
+:storage-ap|アラインメント力を指定します (default=4)
+:storage-bucket-size|バケット数を設定します (default=131071)
+:storage-cache-size|削除ヘッダのキャッシュサイズを指定します (default=65536)
+:storage-compress|ストレージデータの圧縮オプションを指定します(deflate|bz2|tcbs) (default=none)
+:storage-large|指定するとバケットの個々の要素を8バイト（64ビット）で扱います (default=none)
+:storage-type|利用するストレージタイプを指定します (Tokyo Cabinet Hashデータベース(tch)のみサポート) (default=tch)
+:thread-pool-size|スレッドプールの最大数を指定します (default=5)
