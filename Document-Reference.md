@@ -1,5 +1,7 @@
 ## Compatibility with memcached
 
+#contents
+
 ### Incompatibility
 
 #### flush_all <expiration time>
@@ -12,11 +14,13 @@ Flare supports some extended commands and arguments (not in memcached).
 
 #### dump
 
-:syntax|dump ([wait]) ([partition]) ([partition size])
-:response|VALUE [key] [flag] [size] [version] [expiration]~
-(data)~
-...~
-END
+**syntax**
+> dump ([wait]) ([partition]) ([partition size])
+**response**
+> VALUE [key] [flag] [size] [version] [expiration]~
+> (data)~
+> ...~
+> END
 
 - wait: wait msec for each key retrieval (msec) (default = 0)
 - partition: target partition to dump
@@ -26,7 +30,8 @@ Dump all the data in the target node. If partition arguments are specified, only
 
 #### dump_key (>= 1.1.0)
 
-:syntax|dump_key ([partition]) ([partition size])
+-syntax
+ -dump_key ([partition]) ([partition size])
 :response|KEY [key]~
 ...~
 END
@@ -38,41 +43,47 @@ Dump all the keys in the target node. If partition arguments are specified, only
 
 #### kill
 
-:syntax|kill [thread id]
+-syntax
+ -kill [thread id]
 :response|OK
 
 Kill specified thread (thread id is identified via "stats threads").
 
 #### node add (index server only)
 
-:syntax|node add [server name] [server port]
+-syntax
+ -node add [server name] [server port]
 :response|OK
 
 Node server sends this command at startup (internal command).
 
 #### node role (index server only)
 
-:syntax|node role [server name] [server port] [role=(master|slave|proxy)] [balance] ([partition])
+-syntax
+ -node role [server name] [server port] [role=(master|slave|proxy)] [balance] ([partition])
 :response|OK
 
 Shift node role.
 
 #### node state (index server only)
 
-:syntax|node state [server name] [server port] [state=(active|prepare|down)]
+-syntax
+ -node state [server name] [server port] [state=(active|prepare|down)]
 :response|OK
 
 Shift node state.
 
 #### node remove (index server only)
 
-:syntax|node remove [server name] [server port]
+-syntax
+ -node remove [server name] [server port]
 
 Remove node from index server (only available if target node is down).
 
 #### node sync (index server only)
 
-:syntax|node sync~
+-syntax
+ -node sync~
 NODE [server name] [server port] [role] [state] [partition] [balance] [thread type]~
 ...
 :response|OK
@@ -81,14 +92,16 @@ Index server sends this command to each node if index server detects any change 
 
 #### ping
 
-:syntax|ping
+-syntax
+ -ping
 :response|OK
 
 Always return "OK" (internal command - to watch each node).
 
 #### stats nodes
 
-:syntax|stats nodes
+-syntax
+ -stats nodes
 :response|STAT [node key]:role [value=(master|slave|proxy)]~
 STAT [node_key]:state [value=(active|prepare|down)]~
 STAT [node_key]:partition [value]~
@@ -99,7 +112,8 @@ Show all nodes ("thread_type" is internal id).
 
 #### stats threads
 
-:syntax|stats threads
+-syntax
+ -stats threads
 :response|STAT [thread id]:type [value]~
 STAT [thread id]:peer [value]~
 STAT [thread id]:op [value]~
