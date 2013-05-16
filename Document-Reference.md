@@ -76,7 +76,7 @@ Node server sends this command at startup (internal command).
 
     node role [server name] [server port] [role=(master|slave|proxy)] [balance] ([partition])
 
-:response
+**response**
 
     OK
 
