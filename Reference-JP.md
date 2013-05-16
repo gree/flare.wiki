@@ -1,59 +1,79 @@
-
 ## flarei (インデックスサーバ)
 
 ### コマンドラインオプション
 
-:-f/--config
+
+**-f/--config**
 - 設定ファイルへのパスを指定します
-:-v/--version
+
+**-v/--version**
 - バージョン番号を表示して終了します
-:-h/--help
+
+**-h/--help**
 - コマンドラインヘルプを表示して終了します
 
 ### 設定ファイルオプション
 
 下記のオプションは何れもコマンドラインでも指定可能です。また、[dynamic]と記述されているものはreload(SIGHUP)により動的に変更可能です。
 
-:back-log
+
+**back-log**
 - listen()システムコールへのback logパラメータの値を指定します (default=30)
-:daemonize
+
+**daemonize**
 - 起動時にdaemon化します (default=false)
-:data-dir
+
+**data-dir**
 - データディレクトリへのパスを指定します [required]
-:log-facility
+
+**log-facility**
 - syslogファシリティを指定します (default=none) [dynamic]
-:max-connection
+
+**max-connection**
 - 最大接続数を指定します (default=128) [dynamic]
-:monitor-threshold
+
+**monitor-threshold**
 - ノードダウンと判定するための監視アクセス回数を指定します (default=3) [dynamic]
-:monitor-interval
+
+**monitor-interval**
 - ノード監視間隔を指定します(秒) (default=5) [dynamic]
-:monitor-read-timeout
+
+**monitor-read-timeout**
 - ノード監視時のタイムアウトを指定します(ミリ秒) (default=1000) [dynamic]
-:net-read-timeout
+
+**net-read-timeout**
 - ネットワーク接続時の(サーバ側の)read待ちタイムアウトを指定します (sec) (default=600)
-:partition-type
+
+**partition-type****
 - keyの分散メソッドを指定します (1.0.9現在はmodularのみサポート) (default=modular)
-:server-name
+
+**server-name**
 - インデックスサーバ名を指定します (default=`hostname -f`)
-:server-port
+
+**server-port**
 - インデックスサーバポートを指定します (default=12120)
-:server-socket
+
+**server-socket**
 - Unix Domain Socketを利用する場合のパス名を指定します
-:stack-size
+
+**stack-size**
 - スレッドスタックサイズを指定します(KB) (default=128)
-:thread-pool-size
+
+**thread-pool-size**
 - スレッドプールの最大数を指定します (default=5)
 
 ## flared (ノードサーバ)
 
 ### コマンドラインオプション
 
-:-f/--config
+
+**-f/--config**
 - 設定ファイルへのパスを指定します
-:-v/--version
+
+**-v/--version**
 - バージョン番号を表示して終了します
-:-h/--help
+
+**-h/--help**
 - コマンドラインヘルプを表示します
 
 ### 設定ファイルオプション
@@ -62,47 +82,69 @@
 
 また、storage-ap/storage-bucket-size/storage-largeについては[[Tokyo Cabinetのドキュメントの「ハッシュデータベースのチューニング」>http://1978th.net/tokyocabinet/spex-ja.html#tips]]もご覧ください。
 
-:back-log
+
+**back-log**
 - listen()システムコールへのback logパラメータの値を指定します (default=30)
-:daemonize
+
+**daemonize**
 - 起動時にdaemon化します (default=false)
-:data-dir
+
+**data-dir**
 - データディレクトリへのパスを指定します [required]
-:index-server-name
+
+**index-server-name**
 - インデックスサーバ名を指定します [required]
-:index-server-port
+
+**index-server-port**
 - インデックスサーバポートを指定します (default=12120)
-:log-facility
+
+**log-facility**
 - syslogファシリティを指定します (default=none) [dynamic]
-:max-connection
+
+**max-connection**
 - 最大接続数を指定します (default=128) [dynamic]
-:mutex-slot
+
+**mutex-slot**
 - ストレージI/O時のロックスロット数を指定します (default=64)
-:net-read-timeout
+
+**net-read-timeout**
 - ネットワーク接続時の(サーバ側の)read待ちタイムアウトを指定します (sec) (default=600)
-:proxy-concurrency
+
+**proxy-concurrency**
 - 各ノードサーバへのproxyスレッド数を指定します (default=2)
-:reconstruction-interval
+
+**reconstruction-interval**
 - masterあるいはslave構築時に実行されるアップデート1回毎のウェイトを指定します (usec) (default=0) [dynamic]
-:server-name
+
+**server-name**
 - ノードサーバ名を指定します (default=`hostname -f`)
-:server-port
+
+**server-port**
 - ノードサーバポートを指定します (default=12120)
-:server-socket
+
+**server-socket**
 - Unix Domain Socketを利用する場合のパス名を指定します
-:stack-size
+
+**stack-size**
 - スレッドスタックサイズを指定します(KB) (default=128)
-:storage-ap
+
+**storage-ap**
 - アラインメント力を指定します (default=4)
-:storage-bucket-size
+
+**storage-bucket-size**
 - バケット数を設定します (default=131071)
-:storage-cache-size
+
+**storage-cache-size**
 - 削除ヘッダのキャッシュサイズを指定します (default=65536)
-:storage-compress
+
+**storage-compress**
 - ストレージデータの圧縮オプションを指定します(deflate|bz2|tcbs) (default=none)
-:storage-large
+
+**storage-large**
 - 指定するとバケットの個々の要素を8バイト（64ビット）で扱います (default=none)
-:storage-type
+
+**storage-type**
 - 利用するストレージタイプを指定します (Tokyo Cabinet Hashデータベース(tch)のみサポート) (default=tch)
-:thread-pool-size
+
+**thread-pool-size**
 - スレッドプールの最大数を指定します (default=5)
