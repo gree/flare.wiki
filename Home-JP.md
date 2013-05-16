@@ -1,4 +1,3 @@
-
 ## Flare
 
 Flareは[memcached](http://www.danga.com/memcached/)互換の分散key-valueストレージサーバです。ただし、memcachedには無い多くの機能がサーバ側に追加されています:
@@ -58,4 +57,4 @@ Flareは[memcached](http://www.danga.com/memcached/)互換の分散key-valueス�
  - 高負荷時にmasterをreadyからactiveへ移行する際にデッドロックが発生する問題を修正
  - slaveがmasterへ昇格する際に無駄にdumpが行われる問題を修正
 
-→ [過去のニュース](wiki/News)
+→ [過去のニュース](News)
