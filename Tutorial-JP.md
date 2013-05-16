@@ -32,7 +32,7 @@ Debianパッケージを利用してインストールした場合には/etc/fla
     # スレッドプール最大数
     thread-pool-size = 8
 
-各設定値の詳細な説明については[[リファレンス>Top/OpenSource/Flare/Document/Reference]]をご覧ください。
+各設定値の詳細な説明については[[リファレンス|Reference]]をご覧ください。
 
 ### 2. 設定ファイル(flared)
 
@@ -301,11 +301,13 @@ Debianパッケージからインストールした場合は
 
 これで"node1.example.com:12121"をbalance=1、partition=0でslaveに、という指定になります。この後の動作は下記のようになります。
 
-# "OK"でコマンドが受け付けられるとインデックスサーバは各ノードサーバに、node1.example.com:12121(以下node1)のroleが変更されたことを通知します(このときnode1のstateは強制的に"prepare"となり、balanceは強制的に0となります)
-# 通知を受けたflare.example.com:12121はnode1へのレプリケーションを開始します
-# 通知を受けたnode1はmasterであるflare.example.com:12121からデータのdumpを開始します
-# node1がデータのdumpを完了すると、インデックスサーバにstateを"active"にする通知を行います
-# インデックスサーバはnode1のstateが"active"になったことを全ノードに通知します
+<!--
+"OK"でコマンドが受け付けられるとインデックスサーバは各ノードサーバに、node1.example.com:12121(以下node1)のroleが変更されたことを通知します(このときnode1のstateは強制的に"prepare"となり、balanceは強制的に0となります)
+通知を受けたflare.example.com:12121はnode1へのレプリケーションを開始します
+通知を受けたnode1はmasterであるflare.example.com:12121からデータのdumpを開始します
+node1がデータのdumpを完了すると、インデックスサーバにstateを"active"にする通知を行います
+インデックスサーバはnode1のstateが"active"になったことを全ノードに通知します
+-->
 
 ということでしばらく待ってから"stats nodes"をすると
 
