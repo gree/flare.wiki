@@ -19,17 +19,16 @@ Flare is free software base on [[GNU GENERAL PUBLIC LICENSE Version 2>http://www
 
 ## News
 
-*** [2013/04/16] 1.0.17.1 release [#f6749e35]
+### [2013/04/16] 1.0.17.1 release
 
 released 1.0.17.1
 
-**** 1.0.17.1 [#u011a1e7]
+- 1.0.17.1
+-- feature updates
+--- flarei: sanity check the thread_type value in flare.xml
+-- bug fixes
+--- fixed a duplicate thread id issue
 
-- feature updates
--- flarei: sanity check the thread_type value in flare.xml
-
-- bug fixes
--- fixed a duplicate thread id issue
 
 *** [2013/02/18] 1.0.17 release [#cbfd370c]
 
