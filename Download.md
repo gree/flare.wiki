@@ -113,10 +113,10 @@
 
 - i386
  - [Flare](http://gree.github.io/flare/files/flare_1.0.7-1_i386.deb)
- - [Tokyo Cabinet (1.3.20)](http://gree.github.io/flare/files/tokyocabinet-dev_1.3.20-1_i386.deb) ([Tokyo Cabinet Source Code Package](http://fallabs.com/tokyocabinet/tokyocabinet-1.3.20.tar.gz))
+ - [Tokyo Cabinet (1.4.46)](http://gree.github.io/flare/files/tokyocabinet-dev_1.4.46-1_i386.deb) ([Tokyo Cabinet Source Code Package](http://fallabs.com/tokyocabinet/tokyocabinet-1.4.46.tar.gz))
 - amd64
  - [Flare](http://gree.github.io/flare/files/flare_1.0.7-1_amd64.deb)
- - [Tokyo Cabinet (1.3.20)](http://gree.github.io/flare/files/tokyocabinet-dev_1.3.20-1_amd64.deb) ([Tokyo Cabinet Source Code Package](http://fallabs.com/tokyocabinet/tokyocabinet-1.3.20.tar.gz))
+ - [Tokyo Cabinet (1.4.46)](http://gree.github.io/flare/files/tokyocabinet-dev_1.4.46-1_amd64.deb) ([Tokyo Cabinet Source Code Package](http://fallabs.com/tokyocabinet/tokyocabinet-1.4.46.tar.gz))
 
 ## 1.0.6 (more stable)
 
@@ -126,10 +126,10 @@
 
 - i386
  - [Flare](http://gree.github.io/flare/files/flare_1.0.6-1_i386.deb)
- - [Tokyo Cabinet (1.3.20)](http://gree.github.io/flare/files/tokyocabinet-dev_1.3.20-1_i386.deb) ([Tokyo Cabinet Source Code Package](http://fallabs.com/tokyocabinet/tokyocabinet-1.3.20.tar.gz))
+ - [Tokyo Cabinet (1.4.46)](http://gree.github.io/flare/files/tokyocabinet-dev_1.4.46-1_i386.deb) ([Tokyo Cabinet Source Code Package](http://fallabs.com/tokyocabinet/tokyocabinet-1.4.46.tar.gz))
 - amd64
  - [Flare](http://gree.github.io/flare/files/flare_1.0.6-1_amd64.deb)
- - [Tokyo Cabinet (1.3.20)](http://gree.github.io/flare/files/tokyocabinet-dev_1.3.20-1_amd64.deb) ([Tokyo Cabinet Source Code Package](http://fallabs.com/tokyocabinet/tokyocabinet-1.3.20.tar.gz))
+ - [Tokyo Cabinet (1.4.46)](http://gree.github.io/flare/files/tokyocabinet-dev_1.4.46-1_amd64.deb) ([Tokyo Cabinet Source Code Package](http://fallabs.com/tokyocabinet/tokyocabinet-1.4.46.tar.gz))
 
 ## 1.0.5 (stable)
 
@@ -139,10 +139,10 @@
 
 - i386
  - [Flare](http://gree.github.io/flare/files/flare_1.0.5-1_i386.deb)
- - [Tokyo Cabinet (1.3.20)](http://gree.github.io/flare/files/tokyocabinet-dev_1.3.20-1_i386.deb) ([Tokyo Cabinet Source Code Package](http://fallabs.com/tokyocabinet/tokyocabinet-1.3.20.tar.gz))
+ - [Tokyo Cabinet (1.4.46)](http://gree.github.io/flare/files/tokyocabinet-dev_1.4.46-1_i386.deb) ([Tokyo Cabinet Source Code Package](http://fallabs.com/tokyocabinet/tokyocabinet-1.4.46.tar.gz))
 - amd64
  - [Flare](http://gree.github.io/flare/files/flare_1.0.5-1_amd64.deb)
- - [Tokyo Cabinet (1.3.20)](http://gree.github.io/flare/files/tokyocabinet-dev_1.3.20-1_amd64.deb) ([Tokyo Cabinet Source Code Package](http://fallabs.com/tokyocabinet/tokyocabinet-1.3.20.tar.gz))
+ - [Tokyo Cabinet (1.4.46)](http://gree.github.io/flare/files/tokyocabinet-dev_1.4.46-1_amd64.deb) ([Tokyo Cabinet Source Code Package](http://fallabs.com/tokyocabinet/tokyocabinet-1.4.46.tar.gz))
 
 ## 1.0.4
 
@@ -152,10 +152,10 @@
 
 - i386
  - [Flare](http://gree.github.io/flare/files/flare_1.0.4-1_i386.deb)
- - [Tokyo Cabinet (1.3.20)](http://gree.github.io/flare/files/tokyocabinet-dev_1.3.20-1_i386.deb) ([Tokyo Cabinet Source Code Package](http://fallabs.com/tokyocabinet/tokyocabinet-1.3.20.tar.gz))
+ - [Tokyo Cabinet (1.4.46)](http://gree.github.io/flare/files/tokyocabinet-dev_1.4.46-1_i386.deb) ([Tokyo Cabinet Source Code Package](http://fallabs.com/tokyocabinet/tokyocabinet-1.4.46.tar.gz))
 - amd64
  - [Flare](http://gree.github.io/flare/files/flare_1.0.4-1_amd64.deb)
- - [Tokyo Cabinet (1.3.20)](http://gree.github.io/flare/files/tokyocabinet-dev_1.3.20-1_amd64.deb) ([Tokyo Cabinet Source Code Package](http://fallabs.com/tokyocabinet/tokyocabinet-1.3.20.tar.gz))
+ - [Tokyo Cabinet (1.4.46)](http://gree.github.io/flare/files/tokyocabinet-dev_1.4.46-1_amd64.deb) ([Tokyo Cabinet Source Code Package](http://fallabs.com/tokyocabinet/tokyocabinet-1.4.46.tar.gz))
 
 ## 1.0.3
 
@@ -165,10 +165,10 @@
 
 - i386
  - [Flare](http://gree.github.io/flare/files/flare_1.0.3-1_i386.deb)
- - [Tokyo Cabinet (1.3.20)](http://gree.github.io/flare/files/tokyocabinet-dev_1.3.20-1_i386.deb) ([Tokyo Cabinet Source Code Package](http://fallabs.com/tokyocabinet/tokyocabinet-1.3.20.tar.gz))
+ - [Tokyo Cabinet (1.4.46)](http://gree.github.io/flare/files/tokyocabinet-dev_1.4.46-1_i386.deb) ([Tokyo Cabinet Source Code Package](http://fallabs.com/tokyocabinet/tokyocabinet-1.4.46.tar.gz))
 - amd64
  - [Flare](http://gree.github.io/flare/files/flare_1.0.3-1_amd64.deb)
- - [Tokyo Cabinet (1.3.20)](http://gree.github.io/flare/files/tokyocabinet-dev_1.3.20-1_amd64.deb) ([Tokyo Cabinet Source Code Package](http://fallabs.com/tokyocabinet/tokyocabinet-1.3.20.tar.gz))
+ - [Tokyo Cabinet (1.4.46)](http://gree.github.io/flare/files/tokyocabinet-dev_1.4.46-1_amd64.deb) ([Tokyo Cabinet Source Code Package](http://fallabs.com/tokyocabinet/tokyocabinet-1.4.46.tar.gz))
 
 ## 1.0.2
 
@@ -178,10 +178,10 @@
 
 - i386
  - [Flare](http://gree.github.io/flare/files/flare_1.0.2-1_i386.deb)
- - [Tokyo Cabinet (1.3.20)](http://gree.github.io/flare/files/tokyocabinet-dev_1.3.20-1_i386.deb) ([Tokyo Cabinet Source Code Package](http://fallabs.com/tokyocabinet/tokyocabinet-1.3.20.tar.gz))
+ - [Tokyo Cabinet (1.4.46)](http://gree.github.io/flare/files/tokyocabinet-dev_1.4.46-1_i386.deb) ([Tokyo Cabinet Source Code Package](http://fallabs.com/tokyocabinet/tokyocabinet-1.4.46.tar.gz))
 - amd64
  - [Flare](http://gree.github.io/flare/files/flare_1.0.2-1_amd64.deb)
- - [Tokyo Cabinet (1.3.20)](http://gree.github.io/flare/files/tokyocabinet-dev_1.3.20-1_amd64.deb) ([Tokyo Cabinet Source Code Package](http://fallabs.com/tokyocabinet/tokyocabinet-1.3.20.tar.gz))
+ - [Tokyo Cabinet (1.4.46)](http://gree.github.io/flare/files/tokyocabinet-dev_1.4.46-1_amd64.deb) ([Tokyo Cabinet Source Code Package](http://fallabs.com/tokyocabinet/tokyocabinet-1.4.46.tar.gz))
 
 ## 1.0.1
 
@@ -191,10 +191,10 @@
 
 - i386
  - [Flare](http://gree.github.io/flare/files/flare_1.0.1-1_i386.deb)
- - [Tokyo Cabinet (1.3.20)](http://gree.github.io/flare/files/tokyocabinet-dev_1.3.20-1_i386.deb) ([Tokyo Cabinet Source Code Package](http://fallabs.com/tokyocabinet/tokyocabinet-1.3.20.tar.gz))
+ - [Tokyo Cabinet (1.4.46)](http://gree.github.io/flare/files/tokyocabinet-dev_1.4.46-1_i386.deb) ([Tokyo Cabinet Source Code Package](http://fallabs.com/tokyocabinet/tokyocabinet-1.4.46.tar.gz))
 - amd64
  - [Flare](http://gree.github.io/flare/files/flare_1.0.1-1_amd64.deb)
- - [Tokyo Cabinet (1.3.20)](http://gree.github.io/flare/files/tokyocabinet-dev_1.3.20-1_amd64.deb) ([Tokyo Cabinet Source Code Package](http://fallabs.com/tokyocabinet/tokyocabinet-1.3.20.tar.gz))
+ - [Tokyo Cabinet (1.4.46)](http://gree.github.io/flare/files/tokyocabinet-dev_1.4.46-1_amd64.deb) ([Tokyo Cabinet Source Code Package](http://fallabs.com/tokyocabinet/tokyocabinet-1.4.46.tar.gz))
 
 ## 1.0.0
 
@@ -204,7 +204,8 @@
 
 - i386
  - [Flare](http://gree.github.io/flare/files/flare_1.0.0-1_i386.deb)
- - [Tokyo Cabinet (1.3.20)](http://gree.github.io/flare/files/tokyocabinet-dev_1.3.20-1_i386.deb) ([Tokyo Cabinet Source Code Package](http://fallabs.com/tokyocabinet/tokyocabinet-1.3.20.tar.gz))
+ - [Tokyo Cabinet (1.4.46)](http://gree.github.io/flare/files/tokyocabinet-dev_1.4.46-1_i386.deb) ([Tokyo Cabinet Source Code Package](http://fallabs.com/tokyocabinet/tokyocabinet-1.4.46.tar.gz))
 - amd64
  - [Flare](http://gree.github.io/flare/files/flare_1.0.0-1_amd64.deb)
- - [Tokyo Cabinet (1.3.20)](http://gree.github.io/flare/files/tokyocabinet-dev_1.3.20-1_amd64.deb) ([Tokyo Cabinet Source Code Package](http://fallabs.com/tokyocabinet/tokyocabinet-1.3.20.tar.gz))
+ - [Tokyo Cabinet (1.4.46)](http://gree.github.io/flare/files/tokyocabinet-dev_1.4.46-1_amd64.deb) ([Tokyo Cabinet Source Code Package](http://fallabs.com/tokyocabinet/tokyocabinet-1.4.46.tar.gz))
+
