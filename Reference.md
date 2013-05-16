@@ -1,14 +1,17 @@
-* Reference [#pe414622]
+## flarei (index server)
 
-** flarei (index server) [#x1b953a7]
+### command line option
 
-*** command line option [#lffb075c]
+**-f/--config**
+- specify path to configuratio file
 
-:-f/--config|specify path to configuratio file
-:-v/--version|display version and exit
-:-h/--help|display help and exit
+**-v/--version**
+- display version and exit
 
-*** configuration file option [#s3d181e6]
+**-h/--help**
+- display help and exit
+
+### configuration file option
 
 Following options are also available as command line options, and "[dynamic]" options accept runtime updates w/ SIGHUP (reload).
 
@@ -28,15 +31,15 @@ Following options are also available as command line options, and "[dynamic]" op
 :stack-size|stack size of each thread (KB) (default=128)
 :thread-pool-size|max thread pool size (default=5)
 
-** flared (node server) [#f701684a]
+## flared (node server)
 
-*** command line option [#a37f3d3d]
+### command line option
 
 :-f/--config|specify path to configuratio file
 :-v/--version|display version and exit
 :-h/--help|display help and exit
 
-*** configuration file option [#u79a5b53]
+### configuration file option
 
 Following options are also available as command line options, and "[dynamic]" options accept runtime updates w/ SIGHUP (reload).
 
