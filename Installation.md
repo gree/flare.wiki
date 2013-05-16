@@ -40,14 +40,14 @@ like:
 
 [Download>Top/OpenSource/Flare/Download-en] deb files according to your architecture (i386 or amd64), and "dpkg -i".
 
- $ wget 'http://labs.gree.jp/data/source/tokyocabinet-dev_1.3.20-1_i386.deb'
+ $ wget 'http://labs.gree.jp/data/source/tokyocabinet-dev_1.3.20-1_i386.deb
  $ sudo dpkg -i tokyocabinet-dev_1.3.20-1_i386.deb
 
 ### 3. Installation of Flare
 
 It's also simple:
 
- $ wget 'http://labs.gree.jp/data/source/flare_1.0.5-1_i386.deb'
+ $ wget 'http://labs.gree.jp/data/source/flare_1.0.5-1_i386.deb
  $ sudo dpkg -i flare_1.0.5-1_i386.deb
 
 and please see also [How To|Tutorial].
