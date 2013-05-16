@@ -10,20 +10,20 @@ Flare also depends on [[boost|http://www.boost.org/]], so please install boost i
 
 Installation of Flare itself is also simple ("configure -> make -> make install" will do).
 
- $ wget 'http://labs.gree.jp/data/source/flare-1.0.5.tgz'
- $ tar zxvf flare-1.0.5.tgz
- $ cd flare-1.0.5
- $ ./configure --with-boost=/usr/local/boost --with-tokyocabinet=/usr/local/tokyocabinet --prefix=/usr/local/flare
- $ make
- $ sudo make install
+    $ wget 'http://labs.gree.jp/data/source/flare-1.0.5.tgz'
+    $ tar zxvf flare-1.0.5.tgz
+    $ cd flare-1.0.5
+    $ ./configure --with-boost=/usr/local/boost --with-tokyocabinet=/usr/local/tokyocabinet --prefix=/usr/local/flare
+    $ make
+    $ sudo make install
 
 (adjust configure options to your installation path)
 
 Some configuration is required before running, so please check [tutorial](Tutorial).
 
-## From Debina package
+## From Debian package
 
-### 1. Installation of depent packages
+### 1. Installation of depending packages
 
 please "apt-get install" before installation of Tokyo Cabinet and Flare.
 
@@ -34,7 +34,7 @@ please "apt-get install" before installation of Tokyo Cabinet and Flare.
 
 like:
 
- $ sudo aptitude install zlib1g libbz2-1.0 libboost-program-options1.33.1 libboost-regex1.33.1
+    $ sudo aptitude install zlib1g libbz2-1.0 libboost-program-options1.33.1 libboost-regex1.33.1
 
 ### 2. Installation of Tokyo Cabinet
 
