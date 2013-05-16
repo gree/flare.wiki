@@ -59,4 +59,4 @@ Flareは[memcached](http://www.danga.com/memcached/)互換の分散key-valueス�
  - 高負荷時にmasterをreadyからactiveへ移行する際にデッドロックが発生する問題を修正
  - slaveがmasterへ昇格する際に無駄にdumpが行われる問題を修正
 
-→ [過去のニュース](News)
+→ [過去のニュース](News-JP)
