@@ -1,12 +1,12 @@
 ## 1.0.18
 
-- [Source Code Package]
+- [Source Code Package](http://gree.github.io/flare/files/flare-1.0.18.zip)
 
 ### Debian Package (squeeze)
 - i386
- - [Flare]
+ - [Flare](http://gree.github.io/flare/files/flare_1.0.18-1+squeeze1_i386.deb)
 - amd64
- - [Flare]
+ - [Flare](http://gree.github.io/flare/files/flare_1.0.18-1+squeeze1_amd64.deb)
 
 ## 1.0.17.1
 
@@ -218,4 +218,3 @@
 - amd64
  - [Flare](http://gree.github.io/flare/files/flare_1.0.0-1_amd64.deb)
  - [Tokyo Cabinet (1.4.46)](http://gree.github.io/flare/files/tokyocabinet-dev_1.4.46-1_amd64.deb) ([Tokyo Cabinet Source Code Package](http://fallabs.com/tokyocabinet/tokyocabinet-1.4.46.tar.gz))
-
