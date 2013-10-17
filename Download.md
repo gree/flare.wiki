@@ -1,3 +1,13 @@
+## 1.0.18
+
+- [Source Code Package]
+
+### Debian Package (squeeze)
+- i386
+ - [Flare]
+- amd64
+ - [Flare]
+
 ## 1.0.17.1
 
 - [Source Code Package](http://gree.github.io/flare/files/flare-1.0.17.1.zip)
