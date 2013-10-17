@@ -25,11 +25,11 @@ Flare is free software base on [GNU GENERAL PUBLIC LICENSE Version 2](http://www
 
 ## News
 
-### [2013/10/17] 1.0.18.1 release
+### [2013/10/17] 1.0.18 release
 
-released 1.0.18.1
+released 1.0.18
 
-**1.0.18.1**
+**1.0.18**
 - feature updates
  - Skip memory tests with valgrind < 3.8
  - Do not build tests when packaging
