@@ -12,6 +12,5 @@
 
 現在下記のOSでの動作を確認済みですが、Tokyo CabinetやBoostが動く環境であればある程度どこでも動くと思います。
 
-- Debian GNU/Linux (i386/etch)
-- Debian GNU/Linux (x86_64/etch)
-- Max OS X (i386/Darwin 9.5.0)
+- Debian GNU/Linux (etch or later, both i386 and amd64)
+- Mac OS X (Darwin 9.5.0, i386, amd64)
