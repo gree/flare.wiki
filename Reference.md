@@ -105,11 +105,20 @@ Following options are also available as command line options, and "[dynamic]" op
 **mutex-slot**
 - lock slot for storage I/O (default=64)
 
+** noreply-window-limit **
+- maximum number of the proxy requests without response (default=0)
+
 **net-read-timeout**
 - network read timeout (sec) (default=600)
 
 **reconstruction-interval**
 - dump interval in usec for each record (affected in case of node reconstruction) (default=0) [dynamic]
+
+**reconstruction-bwlimit**
+- limit I/O bandwidth in KBytes per second for dump operation (affected in case of node reconstruction)  (default=0) [dynamic]
+
+**replication-type**
+- "sync" or "async" for handling a replication query (default=sync) [dynamic]
 
 **proxy-cnncurrency**
 - specify proxy request concurrency (default=2)
@@ -146,3 +155,10 @@ Following options are also available as command line options, and "[dynamic]" op
 
 **thread-pool-size**
 - max thread pool size (default=5)
+
+**proxy-prior-netmask**
+- specify the prioritized nodes by bits of IPv4 netmask for each proxy read request (default=0)
+- If 19 is given then the nodes which have the IPv4 IP address masked by "/19" are prioritized to forward proxy requests
+
+**max-total-thread-queue**
+- limit total queue size of all proxy threads by the specified value (default=0) [dynamic]
