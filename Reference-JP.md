@@ -122,11 +122,11 @@
 - reconstruction-bwlimitと併用できません
 
 **reconstruction-bwlimit**
-- masterあるいはslave構築時に実行されるアップデートのI/O 上限値を指定します(KBytes/sec)(default=0)[dynamic]
+- masterあるいはslave構築時に実行されるアップデートのI/O 上限値を指定します(KBytes/sec) (default=0) [dynamic]
 - reconstruction-intervalと併用できません
 
 **replication-type**
-- replicationを同期また非同期のどちらで実行するかを設定します(default=sync)[dynamic]
+- replicationを同期また非同期のどちらで実行するかを設定します (default=sync) [dynamic]
 
 **server-name**
 - ノードサーバ名を指定します (default=`hostname -f`)
@@ -165,8 +165,8 @@
 - スレッドプールの最大数を指定します (default=5)
 
 **proxy-prior-netmask**
-- 優先してread queryをproxy 転送するnodeをIPv4 netmaskのビット数表記で指定します(default=0)
+- 優先してread queryをproxy 転送するnodeをIPv4 netmaskのビット数表記で指定します (default=0)
 - 19と指定すると，"/19"にマッチするnodeに優先してproxyします
 
 **max-total-thread-queue**
-- スレッドキューの最大値を設定します(default=0)[dynamic]
+- スレッドキューの最大値を設定します (default=0) [dynamic]
