@@ -48,7 +48,7 @@
 **partition-size**
 - パーティションの最大サイズを指定します (default=1024)
 
-**partition-type****
+**partition-type**
 - keyの分散メソッドを指定します (1.0.18現在はmodularのみサポート) (default=modular)
 
 **key-hash-algorithm**
