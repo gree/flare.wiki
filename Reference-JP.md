@@ -45,8 +45,15 @@
 **net-read-timeout**
 - ネットワーク接続時の(サーバ側の)read待ちタイムアウトを指定します (sec) (default=600)
 
+**partition-size**
+- パーティションの最大サイズを指定します (default=1024)
+
 **partition-type****
-- keyの分散メソッドを指定します (1.0.9現在はmodularのみサポート) (default=modular)
+- keyの分散メソッドを指定します (1.0.18現在はmodularのみサポート) (default=modular)
+
+**key-hash-algorithm**
+- keyのHashアルゴリズムを指定します (1.0.18現在は下記をサポート) (default=simple)
+- simple, bitshift, crc32, alert32, murmur, jenkins
 
 **server-name**
 - インデックスサーバ名を指定します (default=`hostname -f`)
