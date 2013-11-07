@@ -169,4 +169,4 @@
 - 19と指定すると，"/19"にマッチするnodeに優先してproxyします
 
 **max-total-thread-queue**
-- スレッドキューの最大値を設定します (default=0) [dynamic]
+- 全スレッドキューの合計最大値を設定します (default=0) [dynamic]
