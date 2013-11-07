@@ -81,7 +81,7 @@
 
 下記のオプションは何れもコマンドラインでも指定可能です。また、[dynamic]と記述されているものはreload(SIGHUP)により動的に変更可能です。
 
-また、storage-ap/storage-bucket-size/storage-largeについては[[Tokyo Cabinetのドキュメントの「ハッシュデータベースのチューニング」|http://fallabs.com/tokyocabinet/spex-ja.html#tips]]もご覧ください。
+また、storage-ap/storage-fp/storage-bucket-size/storage-largeについては[[Tokyo Cabinetのドキュメントの「ハッシュデータベースのチューニング」|http://fallabs.com/tokyocabinet/spex-ja.html#tips]]もご覧ください。
 
 
 **back-log**
@@ -108,6 +108,9 @@
 **mutex-slot**
 - ストレージI/O時のロックスロット数を指定します (default=64)
 
+**noreply-window-limit**
+- queryをproxy転送する際に応答不要で転送する数の上限値を指定します (default=0)
+
 **net-read-timeout**
 - ネットワーク接続時の(サーバ側の)read待ちタイムアウトを指定します (sec) (default=600)
 
@@ -115,7 +118,15 @@
 - 各ノードサーバへのproxyスレッド数を指定します (default=2)
 
 **reconstruction-interval**
-- masterあるいはslave構築時に実行されるアップデート1回毎のウェイトを指定します (usec) (default=0) [dynamic]
+- masterあるいはslave構築時に実行されるアップデート1回毎の間隔を指定します (usec) (default=0) [dynamic]
+- reconstruction-bwlimitと併用できません
+
+**reconstruction-bwlimit**
+- masterあるいはslave構築時に実行されるアップデートのI/O 上限値を指定します(KBytes/sec)(default=0)[dynamic]
+- reconstruction-intervalと併用できません
+
+**replication-type**
+- replicationを同期また非同期のどちらで実行するかを設定します(default=sync)[dynamic]
 
 **server-name**
 - ノードサーバ名を指定します (default=`hostname -f`)
@@ -131,6 +142,9 @@
 
 **storage-ap**
 - アラインメント力を指定します (default=4)
+
+**storage-fp**
+- ストレージの空間効率を指定します(default=10)
 
 **storage-bucket-size**
 - バケット数を設定します (default=131071)
@@ -149,3 +163,10 @@
 
 **thread-pool-size**
 - スレッドプールの最大数を指定します (default=5)
+
+**proxy-prior-netmask**
+- 優先してread queryをproxy 転送するnodeをIPv4 netmaskのビット数表記で指定します(default=0)
+- 19と指定すると，"/19"にマッチするnodeに優先してproxyします
+
+**max-total-thread-queue**
+- スレッドキューの最大値を設定します(default=0)[dynamic]
