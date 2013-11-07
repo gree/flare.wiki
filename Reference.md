@@ -105,7 +105,7 @@ Following options are also available as command line options, and "[dynamic]" op
 **mutex-slot**
 - lock slot for storage I/O (default=64)
 
-** noreply-window-limit **
+**noreply-window-limit**
 - maximum number of the proxy requests without response (default=0)
 
 **net-read-timeout**
