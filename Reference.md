@@ -52,7 +52,8 @@ Following options are also available as command line options, and "[dynamic]" op
 - partitioning algorithm type (default=modular)
 
 **key-hash-algorithm**
-- specify hash algorithm for keys from "simple", "bitshift", "crc32", "alert32", "murmur" and "jenkins" (default=simple)
+- specify hash algorithm for keys from below options (default=simple)
+- simple, bitshift, crc32, alert32, murmur and jenkins
 
 **server-name**
 - server name (default=`hostname -f`)
