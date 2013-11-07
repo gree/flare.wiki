@@ -45,17 +45,23 @@ Following options are also available as command line options, and "[dynamic]" op
 **net-read-timeout**
 - network read timeout (sec) (default=600)
 
+**partition-size**
+- maximum partition size (default=1024)
+
 **partition-type**
 - partitioning algorithm type (default=modular)
 
-**reconstruction-interval**
-- dump interval in usec for each record (affected in case of node reconstruction) (default=0) [dynamic]
+**key-hash-algorithm**
+- specify hash algorithm for keys from "simple", "bitshift", "crc32", "alert32", "murmur" and "jenkins" (default=simple)
 
 **server-name**
 - server name (default=`hostname -f`)
 
 **server-port**
 - server port (default=12120)
+
+**server-socket**
+- path to unix domain socket
 
 **stack-size**
 - stack size of each thread (KB) (default=128)
@@ -111,6 +117,9 @@ Following options are also available as command line options, and "[dynamic]" op
 **net-read-timeout**
 - network read timeout (sec) (default=600)
 
+**proxy-cnncurrency**
+- specify proxy request concurrency (default=2)
+
 **reconstruction-interval**
 - dump interval in usec for each record (affected in case of node reconstruction) (default=0) [dynamic]
 
@@ -119,9 +128,6 @@ Following options are also available as command line options, and "[dynamic]" op
 
 **replication-type**
 - "sync" or "async" for handling a replication query (default=sync) [dynamic]
-
-**proxy-cnncurrency**
-- specify proxy request concurrency (default=2)
 
 **server-name**
 - server name (default=`hostname -f`)
@@ -137,6 +143,9 @@ Following options are also available as command line options, and "[dynamic]" op
 
 **storage-ap**
 - alignment power (default=4)
+
+**storage-fp**
+- space efficiency of database (default=10)
 
 **storage-bucket-size**
 - number of buckets (recommends twice of estimated number of records) (default=131071)
