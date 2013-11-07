@@ -53,7 +53,7 @@ Following options are also available as command line options, and "[dynamic]" op
 
 **key-hash-algorithm**
 - specify hash algorithm for keys from below options (default=simple)
-- simple / bitshift / crc32 / alert32 / murmur / jenkins
+- simple, bitshift, crc32, alert32, murmur, jenkins
 
 **server-name**
 - server name (default=`hostname -f`)
