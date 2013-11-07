@@ -161,4 +161,4 @@ Following options are also available as command line options, and "[dynamic]" op
 - If 19 is given then the nodes which have the IPv4 IP address masked by "/19" are prioritized to forward proxy requests
 
 **max-total-thread-queue**
-- limit total queue size of proxy threads by the specified value (default=0) [dynamic]
+- limit total queue size of threads by the specified value (default=0) [dynamic]
