@@ -126,11 +126,9 @@
 
 **reconstruction-interval**
 - masterあるいはslave構築時に実行されるアップデート1回毎の間隔を指定します (usec) (default=0) [dynamic]
-- reconstruction-bwlimitと併用できません
 
 **reconstruction-bwlimit**
 - masterあるいはslave構築時に実行されるアップデートのI/O 上限値を指定します(KBytes/sec) (default=0) [dynamic]
-- reconstruction-intervalと併用できません
 
 **replication-type**
 - replicationを同期また非同期のどちらで実行するかを設定します (default=sync) [dynamic]
