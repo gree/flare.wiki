@@ -25,6 +25,19 @@ Flare is free software base on [GNU GENERAL PUBLIC LICENSE Version 2](http://www
 
 ## News
 
+### [2013/12/20] 1.0.18.1 release
+
+released 1.0.18.1
+
+**1.0.18.1**
+- feature updates
+ - Allow combination of reconstruct-interval and reconstruct-bwlimit
+
+- bug fixes
+ - Fix a crash when a log message contains a format string
+ - Fixed invalid input of set command and added test cases
+ - Safety dump operation
+
 ### [2013/10/17] 1.0.18 release
 
 released 1.0.18
