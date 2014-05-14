@@ -70,6 +70,13 @@
 **thread-pool-size**
 - スレッドプールの最大数を指定します (default=5)
 
+**index-db**
+- インデックス情報を保存するファイルのディレクトリへのパス又はzookeeperサーバーのURIを指定します。文法は以下の例を参照してください。 [default=`file://$data_dir`]
+```
+index-db = file://path/to/index-db-dir
+index-db = zookeeper://zookeeper.internal:39913/
+```
+
 ## flared (ノードサーバ)
 
 ### コマンドラインオプション
@@ -100,11 +107,18 @@
 **data-dir**
 - データディレクトリへのパスを指定します [required]
 
+**index-servers**
+- インデックスサーバーのアドレス・ポートを指定します。文法は以下の例を参照してください。 [required] [dynamic]
+```
+index-servers = localhost:12120
+index-servers = 100.100.100.100:12120, 100.100.100.101:12120, 100.100.100.102:12120
+```
+
 **index-server-name**
-- インデックスサーバ名を指定します [required]
+- インデックスサーバ名を指定します [deprecated]
 
 **index-server-port**
-- インデックスサーバポートを指定します (default=12120)
+- インデックスサーバポートを指定します (default=12120) [deprecated]
 
 **log-facility**
 - syslogファシリティを指定します (default=none) [dynamic]
