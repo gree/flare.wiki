@@ -19,11 +19,31 @@ Flare is a distributed, and persistent key-value storage compatible with [memcac
 
 Flare is free software base on [GNU GENERAL PUBLIC LICENSE Version 2](http://www.gnu.org/licenses/gpl-2.0.html).
 
-- [[Download|Download]] (latest version: 1.0.18)
+- [[Download|Download]] (latest version: 1.1.0)
 - [Source Code Repository (github)](http://github.com/gree/flare/tree)
 - [[Documents|Documents]]
 
 ## News
+
+### [2014/05/14] 1.1.0 release
+released 1.1.0
+
+**1.1.0**
+- feature updates
+  - Redundant index servers
+  - Add coordinator classes to store and restore the state of the index server
+    - Add coordinator class for handling the state of the index server
+    - Move the code for storing and restoring flare.xml from cluster to file_coordinator
+    - Add zookeeper_coordinator class to store flare.xml into a zookeeper cluster
+    - Add --index-db option to flarei to specify a database for storing flare.xml
+    - Add --index-servers option to flared to specify multiple index servers
+    - Add connect_retry_limit parameter to connection_tcp to avoid retrying too much in open()
+  - Improved statistics information
+  - Automatically node down when storage error happens
+
+- bug fixes
+  - Modified include guards to fit them to the C++ standard naming convention.
+  - Remove unnecessary null check and avoid double free
 
 ### [2013/12/20] 1.0.18.1 release
 
