@@ -25,6 +25,10 @@ Flareは[memcached](http://www.danga.com/memcached/)互換の分散key-valueス�
 
 ## ニュース
 
+### [2014/05/14] 1.1.0リリース
+
+バージョン1.1.0をリリースしました。([detail](Home))
+
 ### [2013/12/20] 1.0.18.1リリース
 
 バージョン1.0.18.1をリリースしました。([detail](Home))
