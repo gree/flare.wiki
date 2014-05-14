@@ -1,3 +1,11 @@
+## 1.1.0
+
+### Debian Package (squeeze)
+- i386
+ - [Flare](http://gree.github.io/flare/files/flare_1.1.0-1+squeeze1_i386.deb)
+- amd64
+ - [Flare](http://gree.github.io/flare/files/flare_1.1.0-1+squeeze1_amd64.deb)
+
 ## 1.0.18.1
 
 ### Debian Package (squeeze)
