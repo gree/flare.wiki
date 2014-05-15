@@ -70,6 +70,14 @@ Following options are also available as command line options, and "[dynamic]" op
 **thread-pool-size**
 - max thread pool size (default=5)
 
+**index-db**
+- Specify where a flare.xml is stored.
+- You can select either a local file directory or a zookeeper server.[default=file://$data_dir]
+```
+index-db = file://path/to/index-db-dir
+index-db = zookeeper://zookeeper.internal:39913/
+```
+
 ## flared (node server)
 
 ### command line option
@@ -97,11 +105,20 @@ Following options are also available as command line options, and "[dynamic]" op
 **data-dir**
 - specify path to data directory [required]
 
+**index-servers**
+- Multiple index servers for the redundant configuration.
+- Specify by the pair of IP address and port number such as the below.
+- If this parameter is given then "index-server-name" and "index-server-port" are ignored.[required] [dynamic]
+```
+index-servers = localhost:12120
+index-servers = 100.100.100.100:12120, 100.100.100.101:12120, 100.100.100.102:12120
+```
+
 **index-server-name**
-- index server name [required]
+- index server name [deprecated]
 
 **index-server-port**
-- index server port (default=12120)
+- index server port (default=12120) [deprecated]
 
 **log-facility**
 - specify syslog facility (default=none) [dynamic]
