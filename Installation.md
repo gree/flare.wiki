@@ -21,33 +21,34 @@ Installation of Flare itself is also simple ("configure -> make -> make install"
 
 Some configuration is required before running, so please check [tutorial](Tutorial).
 
-## From Debian package
+## From Debian package (squeeze)
 
 ### 1. Installation of depending packages
 
-please "apt-get install" before installation of Tokyo Cabinet and Flare.
+please "apt-get install" before installation of additional packages and Flare.
 
-- zlib1g
-- libbz2-1.0
-- libboost-program-options1.33.1
-- libboost-regex1.33.1
+    $ sudo aptitude install zlib1g libbz2-1.0 liblzo2-2 libboost-all-dev
 
-like:
-
-    $ sudo aptitude install zlib1g libbz2-1.0 libboost-program-options1.33.1 libboost-regex1.33.1
-
-### 2. Installation of Tokyo Cabinet
+### 2. Installation of additional packages
 
 [Download](Download) deb files according to your architecture (i386 or amd64), and "dpkg -i".
 
-    $ wget 'http://labs.gree.jp/data/source/tokyocabinet-dev_1.3.20-1_i386.deb
-    $ sudo dpkg -i tokyocabinet-dev_1.3.20-1_i386.deb
+    $ wget 'http://gree.github.io/flare/files/libzookeeper-mt2_3.3.5+dfsg1-2_amd64.deb'
+    $ sudo dpkg -i libzookeeper-mt2_3.3.5+dfsg1-2_amd64.deb
+    $ wget 'http://gree.github.io/flare/files/libkyotocabinet16_1.2.76-5+squeeze1_amd64.deb'
+    $ sudo dpkg -i libkyotocabinet16_1.2.76-5+squeeze1_amd64.deb
+    $ wget 'http://gree.github.io/flare/files/libtokyocabinet9_1.4.48+squeeze3_amd64.deb'
+    $ sudo dpkg -i libtokyocabinet9_1.4.48+squeeze3_amd64.deb
+    $ wget 'http://gree.github.io/flare/files/libhashkit2_1.0.8-1+squeeze1_amd64.deb'
+    $ sudo dpkg -i libhashkit2_1.0.8-1+squeeze1_amd64.deb
+
+All packages are available at https://github.com/gree/flare/tree/gh-pages/files.
 
 ### 3. Installation of Flare
 
 It's also simple:
 
-    $ wget 'http://labs.gree.jp/data/source/flare_1.0.5-1_i386.deb
-    $ sudo dpkg -i flare_1.0.5-1_i386.deb
+    $ wget 'http://gree.github.io/flare/files/flare_1.1.0-1+squeeze1_amd64.deb'
+    $ sudo dpkg -i flare_1.1.0-1+squeeze1_amd64.deb
 
 and please see also [Tutorial](Tutorial).
