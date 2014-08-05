@@ -35,35 +35,38 @@ boostのインストールが完了したらFlareをインストールします�
 
 以上でインストールは完了です。起動する前に少しだけ設定が必要なので[[チュートリアル|Tutorial]]をご覧ください。
 
-## Debianパッケージ
+## Debianパッケージ (squeeze)
 
 ### 1. 依存パッケージのインストール
 
 Tokyo CabinetとFlareをインストールする前に、以下の依存パッケージをインストールしておきます(以下はetchの場合です)。
 
-- zlib1g
-- libbz2-1.0
-- libboost-program-options1.33.1
-- libboost-regex1.33.1
-
-    $ sudo aptitude install zlib1g libbz2-1.0 libboost-program-options1.33.1 libboost-regex1.33.1
+    $ sudo aptitude install zlib1g libbz2-1.0 liblzo2-2 libboost-all-dev
 
 という感じです。
 
-### 2. Tokyo Cabinetのインストール
+### 2. 追加パッケージのインストール
 
-[[ダウンロード|Download]]ページからご利用のアーキテクチャに対応したパッケージ(現在はi386とamd64を提供しています)をダウンロードして、インストールしてください。
+ご利用のアーキテクチャに対応したパッケージ(現在はi386とamd64を提供しています)をダウンロードして、インストールしてください。
 
-以下はi386での例です。
+以下はadm64での例です。
 
-    $ wget 'http://labs.gree.jp/data/source/tokyocabinet-dev_1.3.20-1_i386.deb'
-    $ sudo dpkg -i tokyocabinet-dev_1.3.20-1_i386.deb
+    $ wget 'http://gree.github.io/flare/files/libzookeeper-mt2_3.3.5+dfsg1-2_amd64.deb'
+    $ sudo dpkg -i libzookeeper-mt2_3.3.5+dfsg1-2_amd64.deb
+    $ wget 'http://gree.github.io/flare/files/libkyotocabinet16_1.2.76-5+squeeze1_amd64.deb'
+    $ sudo dpkg -i libkyotocabinet16_1.2.76-5+squeeze1_amd64.deb
+    $ wget 'http://gree.github.io/flare/files/libtokyocabinet9_1.4.48+squeeze3_amd64.deb'
+    $ sudo dpkg -i libtokyocabinet9_1.4.48+squeeze3_amd64.deb
+    $ wget 'http://gree.github.io/flare/files/libhashkit2_1.0.8-1+squeeze1_amd64.deb'
+    $ sudo dpkg -i libhashkit2_1.0.8-1+squeeze1_amd64.deb
+
+提供してるすべてのパッケージはこちらのリンクから確認できます。 https://github.com/gree/flare/tree/gh-pages/files
 
 ### 3. Flareのインストール
 
 こちらも同様です。
 
-    $ wget 'http://labs.gree.jp/data/source/flare_1.0.0-1_i386.deb'
-    $ sudo dpkg -i flare_1.0.0-1_i386.deb
+    $ wget 'http://gree.github.io/flare/files/flare_1.1.0-1+squeeze1_amd64.deb'
+    $ sudo dpkg -i flare_1.1.0-1+squeeze1_amd64.deb
 
 インストールが無事完了したら[[チュートリアル|Tutorial]]をご覧ください。
