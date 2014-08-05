@@ -10,9 +10,9 @@ Flare also depends on [[boost|http://www.boost.org/]], so please install boost i
 
 Installation of Flare itself is also simple ("configure -> make -> make install" will do).
 
-    $ wget 'http://labs.gree.jp/data/source/flare-1.0.5.tgz'
-    $ tar zxvf flare-1.0.5.tgz
-    $ cd flare-1.0.5
+    $ https://github.com/gree/flare.git
+    $ cd flare
+    $ git checkout X.X.X # If you need to specify version.
     $ ./configure --with-boost=/usr/local/boost --with-tokyocabinet=/usr/local/tokyocabinet --prefix=/usr/local/flare
     $ make
     $ sudo make install
