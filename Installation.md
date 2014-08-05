@@ -31,7 +31,7 @@ please "apt-get install" before installation of additional packages and Flare.
 
 ### 2. Installation of additional packages
 
-[Download](Download) deb files according to your architecture (i386 or amd64), and "dpkg -i".
+Download deb files according to your architecture (i386 or amd64), and "dpkg -i".
 
     $ wget 'http://gree.github.io/flare/files/libzookeeper-mt2_3.3.5+dfsg1-2_amd64.deb'
     $ sudo dpkg -i libzookeeper-mt2_3.3.5+dfsg1-2_amd64.deb
