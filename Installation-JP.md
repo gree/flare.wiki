@@ -13,9 +13,9 @@
 
 次に[[Tokyo Cabinetのページ|http://fallabs.com/tokyocabinet/]]から最新版のソースコードパッケージをダウンロードします(2008/11/25現在1.3.20が最新版です)。あとは普通にconfigure -> make -> make installです(下記のconfigureオプションは趣味ですので適当に変更してください)。
 
-    $ wget 'http://tokyocabinet.sourceforge.net/tokyocabinet-1.3.20.tar.gz'
-    $ tar zxvf tokyocabinet-1.3.20.tar.gz
-    $ cd tokyocabinet-1.3.20
+    $ https://github.com/gree/flare.git
+    $ cd flare
+    $ git checkout X.X.X # バージョンを固定する場合
     $ ./configure --prefix=/usr/local/tokyocabinet
     $ make
     $ sudo make install
@@ -26,9 +26,9 @@ Flareは[[boost|http://www.boost.org/]]を利用しているので、予めこ�
 
 boostのインストールが完了したらFlareをインストールします。まずは[[ダウンロード|Download]]から最新版のソースコードパッケージをダウンロードしてください。あとは(繰り返しですが)configure -> make -> make installです(configureオプションについてはご利用の環境に合わせて適宜変更してください)。
 
-    $ wget 'http://labs.gree.jp/data/source/flare-1.0.0.tgz'
-    $ tar zxvf flare-1.0.0.tgz
-    $ cd flare-1.0.0
+    $ https://github.com/gree/flare.git
+    $ cd flare
+    $ git checkout X.X.X # 特定のバージョンを使用したい場合
     $ ./configure --with-boost=/usr/local/boost --with-tokyocabinet=/usr/local/tokyocabinet --prefix=/usr/local/flare
     $ make
     $ sudo make install
