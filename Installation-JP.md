@@ -13,7 +13,7 @@
 
 次に[[Tokyo Cabinetのページ|http://fallabs.com/tokyocabinet/]]から最新版のソースコードパッケージをダウンロードします(2008/11/25現在1.3.20が最新版です)。あとは普通にconfigure -> make -> make installです(下記のconfigureオプションは趣味ですので適当に変更してください)。
 
-    $ https://github.com/gree/flare.git
+    $ git clone https://github.com/gree/flare.git
     $ cd flare
     $ git checkout X.X.X # バージョンを固定する場合
     $ ./configure --prefix=/usr/local/tokyocabinet
