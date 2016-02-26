@@ -1,3 +1,7 @@
+## 1.3.0
+
+- [Source Code Package](https://github.com/gree/flare/archive/1.3.0.tar.gz)
+
 ## 1.2.0
 
 ### Debian Package (squeeze)
