@@ -24,6 +24,16 @@ Flare is free software base on [GNU GENERAL PUBLIC LICENSE Version 2](http://www
 - [[Documents|Documents]]
 
 ## News
+### [2015/03/25] 1.3.0 release
+released 1.3.0
+
+**1.3.0**
+- feature updates
+  - Forward read queries also according to the cluster-replication-mode
+
+- bug fixes
+  - Fix time_watcher performance
+
 ### [2014/12/17] 1.2.1 release
 released 1.2.1
 
