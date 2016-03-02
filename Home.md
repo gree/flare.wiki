@@ -24,6 +24,13 @@ Flare is free software base on [GNU GENERAL PUBLIC LICENSE Version 2](http://www
 - [[Documents|Documents]]
 
 ## News
+### [2016/03/01] 1.3.1 release
+released 1.3.1
+
+**1.3.1**
+- feature updates
+  - Add "node_map_version" parameter to "stats"
+
 ### [2015/03/25] 1.3.0 release
 released 1.3.0
 
