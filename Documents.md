@@ -1,5 +1,7 @@
 EN / [JP](Documents JP)
 
+**This document is old, so please read [README.md](https://github.com/gree/flare/blob/master/README.md) or [USAGE.md](https://github.com/gree/flare/blob/master/USAGE.md).**
+
 - [Installation](Installation)
 - How-to
  - [Tutorial](Tutorial)
