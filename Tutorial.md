@@ -1,3 +1,5 @@
+**This document is old, so please read [README.md](https://github.com/gree/flare/blob/master/README.md) or [USAGE.md](https://github.com/gree/flare/blob/master/USAGE.md).**
+
 ## Starting a node
 
 First of all, start Flare as a single node. And we need to decide data directory in advance. Following examples assume that data directory is "/home/flare".
