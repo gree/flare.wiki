@@ -1,3 +1,5 @@
+**This document is old, so please read [README.md](https://github.com/gree/flare/blob/master/README.md).**
+
 ## 1.3.0
 
 - [Source Code Package](https://github.com/gree/flare/archive/1.3.0.tar.gz)
