@@ -1,3 +1,5 @@
+**このドキュメントは古くなっています。[README.md](https://github.com/gree/flare/blob/master/README.md) または [USAGE.md](https://github.com/gree/flare/blob/master/USAGE.md)を参考にしてください。**
+
 ## ノードの起動
 
 インストールが完了したら、まずは1つのノードで起動させます。起動前に、Flareのデータディレクトリを決定しておきます。ここでは
