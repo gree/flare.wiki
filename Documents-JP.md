@@ -1,5 +1,7 @@
 [EN](Documents) / JP
 
+**このドキュメントは古くなっています。[README.md](https://github.com/gree/flare/blob/master/README.md) または [USAGE.md](https://github.com/gree/flare/blob/master/USAGE.md)を参考にしてください。**
+
 - [[インストール|Installation JP]]
 - How-to
  - [[チュートリアル|Tutorial JP]]
